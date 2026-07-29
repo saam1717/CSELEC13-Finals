@@ -14,6 +14,7 @@ namespace CSELEC13_Finals
     public partial class Form1 : Form
     {
         UIControl.SysUC system = new UIControl.SysUC();
+        UIControl.AppsUC installed_apps = new UIControl.AppsUC();
 
         public Form1()
         {
@@ -97,7 +98,9 @@ namespace CSELEC13_Finals
 
         private void button1_Click(object sender, EventArgs e)
         {
-
+            mainPanel.Controls.Clear();
+            mainPanel.Controls.Add(installed_apps);
+            installed_apps.Dock = DockStyle.Fill;
         }
 
         private void CategorySystemBtn_Click(object sender, EventArgs e)
