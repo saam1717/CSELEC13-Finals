@@ -30,6 +30,8 @@
         {
             this.components = new System.ComponentModel.Container();
             this.CategoryPanel = new System.Windows.Forms.Panel();
+            this.GameModeBtn = new System.Windows.Forms.Button();
+            this.TimeLangBtn = new System.Windows.Forms.Button();
             this.app_btn = new System.Windows.Forms.Button();
             this.CategoryPersonalizationBtn = new System.Windows.Forms.Button();
             this.CategoryNetworkBtn = new System.Windows.Forms.Button();
@@ -42,6 +44,8 @@
             // 
             // CategoryPanel
             // 
+            this.CategoryPanel.Controls.Add(this.GameModeBtn);
+            this.CategoryPanel.Controls.Add(this.TimeLangBtn);
             this.CategoryPanel.Controls.Add(this.app_btn);
             this.CategoryPanel.Controls.Add(this.CategoryPersonalizationBtn);
             this.CategoryPanel.Controls.Add(this.CategoryNetworkBtn);
@@ -52,6 +56,28 @@
             this.CategoryPanel.Name = "CategoryPanel";
             this.CategoryPanel.Size = new System.Drawing.Size(264, 666);
             this.CategoryPanel.TabIndex = 16;
+            // 
+            // GameModeBtn
+            // 
+            this.GameModeBtn.Location = new System.Drawing.Point(2, 337);
+            this.GameModeBtn.Margin = new System.Windows.Forms.Padding(2);
+            this.GameModeBtn.Name = "GameModeBtn";
+            this.GameModeBtn.Size = new System.Drawing.Size(260, 52);
+            this.GameModeBtn.TabIndex = 7;
+            this.GameModeBtn.Text = "Game Mode";
+            this.GameModeBtn.UseVisualStyleBackColor = true;
+            this.GameModeBtn.Click += new System.EventHandler(this.GameModeBtn_Click);
+            // 
+            // TimeLangBtn
+            // 
+            this.TimeLangBtn.Location = new System.Drawing.Point(2, 281);
+            this.TimeLangBtn.Margin = new System.Windows.Forms.Padding(2);
+            this.TimeLangBtn.Name = "TimeLangBtn";
+            this.TimeLangBtn.Size = new System.Drawing.Size(260, 52);
+            this.TimeLangBtn.TabIndex = 6;
+            this.TimeLangBtn.Text = "Time and Language";
+            this.TimeLangBtn.UseVisualStyleBackColor = true;
+            this.TimeLangBtn.Click += new System.EventHandler(this.TimeLangBtn_Click);
             // 
             // app_btn
             // 
@@ -144,6 +170,8 @@
         private System.Windows.Forms.Button app_btn;
         private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
         private System.Windows.Forms.Panel mainPanel;
+        private System.Windows.Forms.Button TimeLangBtn;
+        private System.Windows.Forms.Button GameModeBtn;
     }
 }
 

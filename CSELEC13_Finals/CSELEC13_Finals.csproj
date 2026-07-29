@@ -61,11 +61,23 @@
     <Compile Include="UIControl\category\AppsUC.Designer.cs">
       <DependentUpon>AppsUC.cs</DependentUpon>
     </Compile>
+    <Compile Include="UIControl\category\GameModeUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UIControl\category\GameModeUC.Designer.cs">
+      <DependentUpon>GameModeUC.cs</DependentUpon>
+    </Compile>
     <Compile Include="UIControl\category\SysUC.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="UIControl\category\SysUC.Designer.cs">
       <DependentUpon>SysUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UIControl\category\TimeLangUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UIControl\category\TimeLangUC.Designer.cs">
+      <DependentUpon>TimeLangUC.cs</DependentUpon>
     </Compile>
     <Compile Include="utility\PaintUtility.cs" />
     <EmbeddedResource Include="Form1.resx">
@@ -83,8 +95,14 @@
     <EmbeddedResource Include="UIControl\category\AppsUC.resx">
       <DependentUpon>AppsUC.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="UIControl\category\GameModeUC.resx">
+      <DependentUpon>GameModeUC.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UIControl\category\SysUC.resx">
       <DependentUpon>SysUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIControl\category\TimeLangUC.resx">
+      <DependentUpon>TimeLangUC.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>

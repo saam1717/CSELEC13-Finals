@@ -20,3 +20,5 @@ C:\Users\ciaba\source\repos\saam1717\CSELEC13-Finals\CSELEC13_Finals\obj\Debug\C
 C:\Users\ciaba\source\repos\saam1717\CSELEC13-Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.pdb
 C:\Users\ciaba\source\repos\saam1717\CSELEC13-Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.UIControl.SysUC.resources
 C:\Users\ciaba\source\repos\saam1717\CSELEC13-Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.UIControl.AppsUC.resources
+C:\Users\ciaba\source\repos\saam1717\CSELEC13-Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.UIControl.category.TimeLangUC.resources
+C:\Users\ciaba\source\repos\saam1717\CSELEC13-Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.UIControl.category.GameModeUC.resources
