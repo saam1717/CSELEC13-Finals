@@ -1,0 +1,10 @@
+C:\Users\macbookpro\source\repos\CSELEC13_Finals\CSELEC13_Finals\bin\Debug\CSELEC13_Finals.exe.config
+C:\Users\macbookpro\source\repos\CSELEC13_Finals\CSELEC13_Finals\bin\Debug\CSELEC13_Finals.exe
+C:\Users\macbookpro\source\repos\CSELEC13_Finals\CSELEC13_Finals\bin\Debug\CSELEC13_Finals.pdb
+C:\Users\macbookpro\source\repos\CSELEC13_Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.csproj.AssemblyReference.cache
+C:\Users\macbookpro\source\repos\CSELEC13_Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.Form1.resources
+C:\Users\macbookpro\source\repos\CSELEC13_Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.Properties.Resources.resources
+C:\Users\macbookpro\source\repos\CSELEC13_Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.csproj.GenerateResource.cache
+C:\Users\macbookpro\source\repos\CSELEC13_Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.csproj.CoreCompileInputs.cache
+C:\Users\macbookpro\source\repos\CSELEC13_Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.exe
+C:\Users\macbookpro\source\repos\CSELEC13_Finals\CSELEC13_Finals\obj\Debug\CSELEC13_Finals.pdb
