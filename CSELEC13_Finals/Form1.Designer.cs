@@ -30,6 +30,7 @@
         {
             this.components = new System.ComponentModel.Container();
             this.CategoryPanel = new System.Windows.Forms.Panel();
+            this.AccessibilityBtn = new System.Windows.Forms.Button();
             this.GameModeBtn = new System.Windows.Forms.Button();
             this.TimeLangBtn = new System.Windows.Forms.Button();
             this.app_btn = new System.Windows.Forms.Button();
@@ -44,6 +45,7 @@
             // 
             // CategoryPanel
             // 
+            this.CategoryPanel.Controls.Add(this.AccessibilityBtn);
             this.CategoryPanel.Controls.Add(this.GameModeBtn);
             this.CategoryPanel.Controls.Add(this.TimeLangBtn);
             this.CategoryPanel.Controls.Add(this.app_btn);
@@ -56,6 +58,17 @@
             this.CategoryPanel.Name = "CategoryPanel";
             this.CategoryPanel.Size = new System.Drawing.Size(264, 666);
             this.CategoryPanel.TabIndex = 16;
+            // 
+            // AccessibilityBtn
+            // 
+            this.AccessibilityBtn.Location = new System.Drawing.Point(4, 393);
+            this.AccessibilityBtn.Margin = new System.Windows.Forms.Padding(2);
+            this.AccessibilityBtn.Name = "AccessibilityBtn";
+            this.AccessibilityBtn.Size = new System.Drawing.Size(260, 52);
+            this.AccessibilityBtn.TabIndex = 8;
+            this.AccessibilityBtn.Text = "Accessibility";
+            this.AccessibilityBtn.UseVisualStyleBackColor = true;
+            this.AccessibilityBtn.Click += new System.EventHandler(this.button1_Click_1);
             // 
             // GameModeBtn
             // 
@@ -149,6 +162,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoSize = true;
             this.BackColor = System.Drawing.SystemColors.ControlDark;
             this.ClientSize = new System.Drawing.Size(941, 681);
             this.Controls.Add(this.mainPanel);
@@ -172,6 +186,7 @@
         private System.Windows.Forms.Panel mainPanel;
         private System.Windows.Forms.Button TimeLangBtn;
         private System.Windows.Forms.Button GameModeBtn;
+        private System.Windows.Forms.Button AccessibilityBtn;
     }
 }
 

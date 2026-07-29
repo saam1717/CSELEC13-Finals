@@ -17,6 +17,7 @@ namespace CSELEC13_Finals
         UIControl.AppsUC installed_apps = new UIControl.AppsUC();
         UIControl.category.TimeLangUC timelang = new UIControl.category.TimeLangUC();
         UIControl.category.GameModeUC gamemode = new UIControl.category.GameModeUC();
+        UIControl.category.AccessibilityUC accessibility = new UIControl.category.AccessibilityUC();
 
         public Form1()
         {
@@ -68,6 +69,13 @@ namespace CSELEC13_Finals
             mainPanel.Controls.Clear();
             mainPanel.Controls.Add(gamemode);
             gamemode.Dock = DockStyle.Fill;
+        }
+
+        private void button1_Click_1(object sender, EventArgs e)
+        {
+            mainPanel.Controls.Clear();
+            mainPanel.Controls.Add(accessibility);
+            accessibility.Dock = DockStyle.Fill;
         }
     }
 }

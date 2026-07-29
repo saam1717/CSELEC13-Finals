@@ -55,6 +55,12 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UIControl\category\AccessibilityUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UIControl\category\AccessibilityUC.Designer.cs">
+      <DependentUpon>AccessibilityUC.cs</DependentUpon>
+    </Compile>
     <Compile Include="UIControl\category\AppsUC.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -92,6 +98,9 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="UIControl\category\AccessibilityUC.resx">
+      <DependentUpon>AccessibilityUC.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UIControl\category\AppsUC.resx">
       <DependentUpon>AppsUC.cs</DependentUpon>
     </EmbeddedResource>
