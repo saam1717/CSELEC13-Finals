@@ -134,6 +134,9 @@
     <EmbeddedResource Include="UIControl\GamingUC.resx">
       <DependentUpon>GamingUC.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="UIControl\HomeUC.fil.resx">
+      <DependentUpon>HomeUC.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UIControl\HomeUC.resx">
       <DependentUpon>HomeUC.cs</DependentUpon>
     </EmbeddedResource>

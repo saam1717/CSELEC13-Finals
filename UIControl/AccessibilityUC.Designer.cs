@@ -28,402 +28,402 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.networkLabel = new System.Windows.Forms.Label();
+            this.accessibilityLabel = new System.Windows.Forms.Label();
             this.accessibilityPanel = new System.Windows.Forms.Panel();
             this.accessibilityFlowLayoutPanel = new System.Windows.Forms.FlowLayoutPanel();
-            this.visionBtn = new System.Windows.Forms.Label();
-            this.SecondLayerTextBtn = new System.Windows.Forms.Button();
-            this.SecondLayerVisualBtn = new System.Windows.Forms.Button();
-            this.SecondLayerMouseBtn = new System.Windows.Forms.Button();
-            this.SecondLayerCursorBtn = new System.Windows.Forms.Button();
-            this.SecondLayerMagnifierBtn = new System.Windows.Forms.Button();
-            this.SecondLayerColorBtn = new System.Windows.Forms.Button();
-            this.SecondLayerScreenBtn = new System.Windows.Forms.Button();
-            this.SecondLayerContastBtn = new System.Windows.Forms.Button();
-            this.SecondLayerNarratorBtn = new System.Windows.Forms.Button();
-            this.hearingLabel = new System.Windows.Forms.Label();
-            this.SecondLayerAudioBtn = new System.Windows.Forms.Button();
-            this.SecondLayerHearingBtn = new System.Windows.Forms.Button();
-            this.SecondLayerCaptionsBtn = new System.Windows.Forms.Button();
-            this.interactionLabel = new System.Windows.Forms.Label();
-            this.SecondLayerSpeechBtn = new System.Windows.Forms.Button();
-            this.SecondLayerKeyboardBtn = new System.Windows.Forms.Button();
-            this.SecondLayerMouse2Btn = new System.Windows.Forms.Button();
-            this.SecondLayerEyeControlBtn = new System.Windows.Forms.Button();
+            this.accessibilityVisionLabel = new System.Windows.Forms.Label();
+            this.accessibilityTextSizeBtn = new System.Windows.Forms.Button();
+            this.accessibilityVisualEffectsBtn = new System.Windows.Forms.Button();
+            this.accessibilityMousePointerBtn = new System.Windows.Forms.Button();
+            this.accessibilityTextCursorBtn = new System.Windows.Forms.Button();
+            this.accessibilityMagnifierBtn = new System.Windows.Forms.Button();
+            this.accessibilityColorFiltersBtn = new System.Windows.Forms.Button();
+            this.accessibilityScreenTint = new System.Windows.Forms.Button();
+            this.accessibilityContrastThemesBtn = new System.Windows.Forms.Button();
+            this.accessibilityNarratorBtn = new System.Windows.Forms.Button();
+            this.accessibilityHearingLabel = new System.Windows.Forms.Label();
+            this.accessibilityAudioBtn = new System.Windows.Forms.Button();
+            this.accessibilityHearingBtn = new System.Windows.Forms.Button();
+            this.acessibilityCaptionsBtn = new System.Windows.Forms.Button();
+            this.accessibilityInteractionLabel = new System.Windows.Forms.Label();
+            this.accessibilitySpeechBtn = new System.Windows.Forms.Button();
+            this.accessibilityKeyboardBtn = new System.Windows.Forms.Button();
+            this.accessibilityMouseBtn = new System.Windows.Forms.Button();
+            this.accessibilityEyeControlBtn = new System.Windows.Forms.Button();
             this.accessibilityPanel.SuspendLayout();
             this.accessibilityFlowLayoutPanel.SuspendLayout();
             this.SuspendLayout();
             // 
-            // networkLabel
+            // accessibilityLabel
             // 
-            this.networkLabel.AutoSize = true;
-            this.networkLabel.Font = new System.Drawing.Font("Segoe UI Semibold", 19.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.networkLabel.Location = new System.Drawing.Point(12, 25);
-            this.networkLabel.Name = "networkLabel";
-            this.networkLabel.Size = new System.Drawing.Size(324, 71);
-            this.networkLabel.TabIndex = 24;
-            this.networkLabel.Text = "Accessibility";
+            this.accessibilityLabel.AutoSize = true;
+            this.accessibilityLabel.Font = new System.Drawing.Font("Segoe UI Semibold", 19.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityLabel.Location = new System.Drawing.Point(12, 25);
+            this.accessibilityLabel.Name = "accessibilityLabel";
+            this.accessibilityLabel.Size = new System.Drawing.Size(324, 71);
+            this.accessibilityLabel.TabIndex = 24;
+            this.accessibilityLabel.Text = "Accessibility";
             // 
             // accessibilityPanel
             // 
             this.accessibilityPanel.Controls.Add(this.accessibilityFlowLayoutPanel);
-            this.accessibilityPanel.Location = new System.Drawing.Point(0, 180);
+            this.accessibilityPanel.Location = new System.Drawing.Point(0, 150);
             this.accessibilityPanel.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.accessibilityPanel.Name = "accessibilityPanel";
-            this.accessibilityPanel.Size = new System.Drawing.Size(2497, 1590);
+            this.accessibilityPanel.Size = new System.Drawing.Size(2522, 1521);
             this.accessibilityPanel.TabIndex = 25;
             // 
             // accessibilityFlowLayoutPanel
             // 
             this.accessibilityFlowLayoutPanel.AutoScroll = true;
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.visionBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerTextBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerVisualBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerMouseBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerCursorBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerMagnifierBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerColorBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerScreenBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerContastBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerNarratorBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.hearingLabel);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerAudioBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerHearingBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.interactionLabel);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerSpeechBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerKeyboardBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerMouse2Btn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerEyeControlBtn);
-            this.accessibilityFlowLayoutPanel.Controls.Add(this.SecondLayerCaptionsBtn);
-            this.accessibilityFlowLayoutPanel.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityVisionLabel);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityTextSizeBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityVisualEffectsBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityMousePointerBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityTextCursorBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityMagnifierBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityColorFiltersBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityScreenTint);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityContrastThemesBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityNarratorBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityHearingLabel);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityAudioBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityHearingBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.acessibilityCaptionsBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityInteractionLabel);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilitySpeechBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityKeyboardBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityMouseBtn);
+            this.accessibilityFlowLayoutPanel.Controls.Add(this.accessibilityEyeControlBtn);
             this.accessibilityFlowLayoutPanel.Location = new System.Drawing.Point(0, 5);
             this.accessibilityFlowLayoutPanel.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.accessibilityFlowLayoutPanel.Name = "accessibilityFlowLayoutPanel";
-            this.accessibilityFlowLayoutPanel.Size = new System.Drawing.Size(2497, 1937);
+            this.accessibilityFlowLayoutPanel.Size = new System.Drawing.Size(2497, 1495);
             this.accessibilityFlowLayoutPanel.TabIndex = 0;
             // 
-            // visionBtn
+            // accessibilityVisionLabel
             // 
-            this.visionBtn.AutoSize = true;
-            this.visionBtn.Font = new System.Drawing.Font("Segoe UI Semibold", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.visionBtn.Location = new System.Drawing.Point(3, 0);
-            this.visionBtn.Margin = new System.Windows.Forms.Padding(3, 0, 3, 12);
-            this.visionBtn.Name = "visionBtn";
-            this.visionBtn.Size = new System.Drawing.Size(94, 38);
-            this.visionBtn.TabIndex = 25;
-            this.visionBtn.Text = "Vision";
+            this.accessibilityVisionLabel.AutoSize = true;
+            this.accessibilityVisionLabel.Font = new System.Drawing.Font("Segoe UI Semibold", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityVisionLabel.Location = new System.Drawing.Point(3, 0);
+            this.accessibilityVisionLabel.Margin = new System.Windows.Forms.Padding(3, 0, 3, 12);
+            this.accessibilityVisionLabel.Name = "accessibilityVisionLabel";
+            this.accessibilityVisionLabel.Size = new System.Drawing.Size(94, 38);
+            this.accessibilityVisionLabel.TabIndex = 25;
+            this.accessibilityVisionLabel.Text = "Vision";
             // 
-            // SecondLayerTextBtn
+            // accessibilityTextSizeBtn
             // 
-            this.SecondLayerTextBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerTextBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerTextBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerTextBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerTextBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerTextBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerTextBtn.Location = new System.Drawing.Point(3, 53);
-            this.SecondLayerTextBtn.Name = "SecondLayerTextBtn";
-            this.SecondLayerTextBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerTextBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerTextBtn.TabIndex = 1;
-            this.SecondLayerTextBtn.Text = "   🔠  Text size\r\n          Text size that appears throughout Windows and your ap" +
+            this.accessibilityTextSizeBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityTextSizeBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityTextSizeBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityTextSizeBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityTextSizeBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityTextSizeBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityTextSizeBtn.Location = new System.Drawing.Point(3, 53);
+            this.accessibilityTextSizeBtn.Name = "accessibilityTextSizeBtn";
+            this.accessibilityTextSizeBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityTextSizeBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityTextSizeBtn.TabIndex = 1;
+            this.accessibilityTextSizeBtn.Text = "   🔠  Text size\r\n          Text size that appears throughout Windows and your ap" +
     "ps";
-            this.SecondLayerTextBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerTextBtn.UseVisualStyleBackColor = false;
+            this.accessibilityTextSizeBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityTextSizeBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerVisualBtn
+            // accessibilityVisualEffectsBtn
             // 
-            this.SecondLayerVisualBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerVisualBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerVisualBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerVisualBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerVisualBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerVisualBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerVisualBtn.Location = new System.Drawing.Point(3, 179);
-            this.SecondLayerVisualBtn.Name = "SecondLayerVisualBtn";
-            this.SecondLayerVisualBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerVisualBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerVisualBtn.TabIndex = 2;
-            this.SecondLayerVisualBtn.Text = "   ✨ Visual effects\r\n         Scroll bars, transparency, animations, notification" +
-    " timeout";
-            this.SecondLayerVisualBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerVisualBtn.UseVisualStyleBackColor = false;
+            this.accessibilityVisualEffectsBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityVisualEffectsBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityVisualEffectsBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityVisualEffectsBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityVisualEffectsBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityVisualEffectsBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityVisualEffectsBtn.Location = new System.Drawing.Point(3, 179);
+            this.accessibilityVisualEffectsBtn.Name = "accessibilityVisualEffectsBtn";
+            this.accessibilityVisualEffectsBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityVisualEffectsBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityVisualEffectsBtn.TabIndex = 2;
+            this.accessibilityVisualEffectsBtn.Text = "   ✨   Visual effects\r\n           Scroll bars, transparency, animations, notifica" +
+    "tion timeout";
+            this.accessibilityVisualEffectsBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityVisualEffectsBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerMouseBtn
+            // accessibilityMousePointerBtn
             // 
-            this.SecondLayerMouseBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerMouseBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerMouseBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerMouseBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerMouseBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerMouseBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerMouseBtn.Location = new System.Drawing.Point(3, 305);
-            this.SecondLayerMouseBtn.Name = "SecondLayerMouseBtn";
-            this.SecondLayerMouseBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerMouseBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerMouseBtn.TabIndex = 3;
-            this.SecondLayerMouseBtn.Text = "   🖱️ Mouse pointer and touch\r\n         Mouse pointer color, size";
-            this.SecondLayerMouseBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerMouseBtn.UseVisualStyleBackColor = false;
+            this.accessibilityMousePointerBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityMousePointerBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityMousePointerBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityMousePointerBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityMousePointerBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityMousePointerBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityMousePointerBtn.Location = new System.Drawing.Point(3, 305);
+            this.accessibilityMousePointerBtn.Name = "accessibilityMousePointerBtn";
+            this.accessibilityMousePointerBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityMousePointerBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityMousePointerBtn.TabIndex = 3;
+            this.accessibilityMousePointerBtn.Text = "   🖱️  Mouse pointer and touch\r\n          Mouse pointer color, size";
+            this.accessibilityMousePointerBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityMousePointerBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerCursorBtn
+            // accessibilityTextCursorBtn
             // 
-            this.SecondLayerCursorBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerCursorBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerCursorBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerCursorBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerCursorBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerCursorBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerCursorBtn.Location = new System.Drawing.Point(3, 431);
-            this.SecondLayerCursorBtn.Name = "SecondLayerCursorBtn";
-            this.SecondLayerCursorBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerCursorBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerCursorBtn.TabIndex = 4;
-            this.SecondLayerCursorBtn.Text = "   📝 Text cursor\r\n         Appearance and thickness, text cursor indicator";
-            this.SecondLayerCursorBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerCursorBtn.UseVisualStyleBackColor = false;
+            this.accessibilityTextCursorBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityTextCursorBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityTextCursorBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityTextCursorBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityTextCursorBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityTextCursorBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityTextCursorBtn.Location = new System.Drawing.Point(3, 431);
+            this.accessibilityTextCursorBtn.Name = "accessibilityTextCursorBtn";
+            this.accessibilityTextCursorBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityTextCursorBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityTextCursorBtn.TabIndex = 4;
+            this.accessibilityTextCursorBtn.Text = "   📝  Text cursor\r\n          Appearance and thickness, text cursor indicator";
+            this.accessibilityTextCursorBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityTextCursorBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerMagnifierBtn
+            // accessibilityMagnifierBtn
             // 
-            this.SecondLayerMagnifierBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerMagnifierBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerMagnifierBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerMagnifierBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerMagnifierBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerMagnifierBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerMagnifierBtn.Location = new System.Drawing.Point(3, 557);
-            this.SecondLayerMagnifierBtn.Name = "SecondLayerMagnifierBtn";
-            this.SecondLayerMagnifierBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerMagnifierBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerMagnifierBtn.TabIndex = 5;
-            this.SecondLayerMagnifierBtn.Text = "   🔍Magnifier\r\n        Magnifier reading, zoom increment";
-            this.SecondLayerMagnifierBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerMagnifierBtn.UseVisualStyleBackColor = false;
+            this.accessibilityMagnifierBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityMagnifierBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityMagnifierBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityMagnifierBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityMagnifierBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityMagnifierBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityMagnifierBtn.Location = new System.Drawing.Point(3, 557);
+            this.accessibilityMagnifierBtn.Name = "accessibilityMagnifierBtn";
+            this.accessibilityMagnifierBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityMagnifierBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityMagnifierBtn.TabIndex = 5;
+            this.accessibilityMagnifierBtn.Text = "   🔍 Magnifier\r\n         Magnifier reading, zoom increment";
+            this.accessibilityMagnifierBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityMagnifierBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerColorBtn
+            // accessibilityColorFiltersBtn
             // 
-            this.SecondLayerColorBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerColorBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerColorBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerColorBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerColorBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerColorBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerColorBtn.Location = new System.Drawing.Point(3, 683);
-            this.SecondLayerColorBtn.Name = "SecondLayerColorBtn";
-            this.SecondLayerColorBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerColorBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerColorBtn.TabIndex = 6;
-            this.SecondLayerColorBtn.Text = "   🎨Color filters\r\n        Colorblindness filters, grayscale, inverted";
-            this.SecondLayerColorBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerColorBtn.UseVisualStyleBackColor = false;
+            this.accessibilityColorFiltersBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityColorFiltersBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityColorFiltersBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityColorFiltersBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityColorFiltersBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityColorFiltersBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityColorFiltersBtn.Location = new System.Drawing.Point(3, 683);
+            this.accessibilityColorFiltersBtn.Name = "accessibilityColorFiltersBtn";
+            this.accessibilityColorFiltersBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityColorFiltersBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityColorFiltersBtn.TabIndex = 6;
+            this.accessibilityColorFiltersBtn.Text = "   🎨  Color filters\r\n          Colorblindness filters, grayscale, inverted";
+            this.accessibilityColorFiltersBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityColorFiltersBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerScreenBtn
+            // accessibilityScreenTint
             // 
-            this.SecondLayerScreenBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerScreenBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerScreenBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerScreenBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerScreenBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerScreenBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerScreenBtn.Location = new System.Drawing.Point(3, 809);
-            this.SecondLayerScreenBtn.Name = "SecondLayerScreenBtn";
-            this.SecondLayerScreenBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerScreenBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerScreenBtn.TabIndex = 7;
-            this.SecondLayerScreenBtn.Text = "   🌤️Screen Tint\r\n        Add a subtle color overlay to make your screenm more c" +
-    "omfortable to view\r\n\r\n\r\n";
-            this.SecondLayerScreenBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerScreenBtn.UseVisualStyleBackColor = false;
+            this.accessibilityScreenTint.BackColor = System.Drawing.Color.White;
+            this.accessibilityScreenTint.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityScreenTint.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityScreenTint.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityScreenTint.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityScreenTint.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityScreenTint.Location = new System.Drawing.Point(3, 809);
+            this.accessibilityScreenTint.Name = "accessibilityScreenTint";
+            this.accessibilityScreenTint.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityScreenTint.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityScreenTint.TabIndex = 7;
+            this.accessibilityScreenTint.Text = "   🌤️  Screen tint\r\n          Add a subtle color overlay to make your screen mor" +
+    "e comfortable to view\r\n";
+            this.accessibilityScreenTint.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityScreenTint.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerContastBtn
+            // accessibilityContrastThemesBtn
             // 
-            this.SecondLayerContastBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerContastBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerContastBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerContastBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerContastBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerContastBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerContastBtn.Location = new System.Drawing.Point(3, 935);
-            this.SecondLayerContastBtn.Name = "SecondLayerContastBtn";
-            this.SecondLayerContastBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerContastBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerContastBtn.TabIndex = 8;
-            this.SecondLayerContastBtn.Text = "   ◐   Contrast themes\r\n         Color themes for low vision, light sensitivity";
-            this.SecondLayerContastBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerContastBtn.UseVisualStyleBackColor = false;
+            this.accessibilityContrastThemesBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityContrastThemesBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityContrastThemesBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityContrastThemesBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityContrastThemesBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityContrastThemesBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityContrastThemesBtn.Location = new System.Drawing.Point(3, 935);
+            this.accessibilityContrastThemesBtn.Name = "accessibilityContrastThemesBtn";
+            this.accessibilityContrastThemesBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityContrastThemesBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityContrastThemesBtn.TabIndex = 8;
+            this.accessibilityContrastThemesBtn.Text = "   ◐   Contrast themes\r\n         Color themes for low vision, light sensitivity";
+            this.accessibilityContrastThemesBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityContrastThemesBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerNarratorBtn
+            // accessibilityNarratorBtn
             // 
-            this.SecondLayerNarratorBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerNarratorBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerNarratorBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerNarratorBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerNarratorBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerNarratorBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerNarratorBtn.Location = new System.Drawing.Point(3, 1061);
-            this.SecondLayerNarratorBtn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 12);
-            this.SecondLayerNarratorBtn.Name = "SecondLayerNarratorBtn";
-            this.SecondLayerNarratorBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerNarratorBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerNarratorBtn.TabIndex = 9;
-            this.SecondLayerNarratorBtn.Text = "   🗣️ Narrator\r\n         Voice, verbosity, keyboard, braille";
-            this.SecondLayerNarratorBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerNarratorBtn.UseVisualStyleBackColor = false;
+            this.accessibilityNarratorBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityNarratorBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityNarratorBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityNarratorBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityNarratorBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityNarratorBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityNarratorBtn.Location = new System.Drawing.Point(3, 1061);
+            this.accessibilityNarratorBtn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 12);
+            this.accessibilityNarratorBtn.Name = "accessibilityNarratorBtn";
+            this.accessibilityNarratorBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityNarratorBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityNarratorBtn.TabIndex = 9;
+            this.accessibilityNarratorBtn.Text = "   🗣️   Narrator\r\n           Voice, verbosity, keyboard, braille";
+            this.accessibilityNarratorBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityNarratorBtn.UseVisualStyleBackColor = false;
             // 
-            // hearingLabel
+            // accessibilityHearingLabel
             // 
-            this.hearingLabel.AutoSize = true;
-            this.hearingLabel.Font = new System.Drawing.Font("Segoe UI Semibold", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.hearingLabel.Location = new System.Drawing.Point(3, 1193);
-            this.hearingLabel.Margin = new System.Windows.Forms.Padding(3, 0, 3, 12);
-            this.hearingLabel.Name = "hearingLabel";
-            this.hearingLabel.Size = new System.Drawing.Size(118, 38);
-            this.hearingLabel.TabIndex = 26;
-            this.hearingLabel.Text = "Hearing";
+            this.accessibilityHearingLabel.AutoSize = true;
+            this.accessibilityHearingLabel.Font = new System.Drawing.Font("Segoe UI Semibold", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityHearingLabel.Location = new System.Drawing.Point(3, 1193);
+            this.accessibilityHearingLabel.Margin = new System.Windows.Forms.Padding(3, 0, 3, 12);
+            this.accessibilityHearingLabel.Name = "accessibilityHearingLabel";
+            this.accessibilityHearingLabel.Size = new System.Drawing.Size(118, 38);
+            this.accessibilityHearingLabel.TabIndex = 26;
+            this.accessibilityHearingLabel.Text = "Hearing";
             // 
-            // SecondLayerAudioBtn
+            // accessibilityAudioBtn
             // 
-            this.SecondLayerAudioBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerAudioBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerAudioBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerAudioBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerAudioBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerAudioBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerAudioBtn.Location = new System.Drawing.Point(3, 1246);
-            this.SecondLayerAudioBtn.Name = "SecondLayerAudioBtn";
-            this.SecondLayerAudioBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerAudioBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerAudioBtn.TabIndex = 27;
-            this.SecondLayerAudioBtn.Text = "   🔊 Audio\r\n        Mono audio, audio notifications";
-            this.SecondLayerAudioBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerAudioBtn.UseVisualStyleBackColor = false;
+            this.accessibilityAudioBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityAudioBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityAudioBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityAudioBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityAudioBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityAudioBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityAudioBtn.Location = new System.Drawing.Point(3, 1246);
+            this.accessibilityAudioBtn.Name = "accessibilityAudioBtn";
+            this.accessibilityAudioBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityAudioBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityAudioBtn.TabIndex = 27;
+            this.accessibilityAudioBtn.Text = "   🔊  Audio\r\n          Mono audio, audio notifications";
+            this.accessibilityAudioBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityAudioBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerHearingBtn
+            // accessibilityHearingBtn
             // 
-            this.SecondLayerHearingBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerHearingBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerHearingBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerHearingBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerHearingBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerHearingBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerHearingBtn.Location = new System.Drawing.Point(3, 1372);
-            this.SecondLayerHearingBtn.Name = "SecondLayerHearingBtn";
-            this.SecondLayerHearingBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerHearingBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerHearingBtn.TabIndex = 28;
-            this.SecondLayerHearingBtn.Text = "   🦻 Hearing\r\n         Presets, environment sound control, audio routing\r\n\r\n\r\n";
-            this.SecondLayerHearingBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerHearingBtn.UseVisualStyleBackColor = false;
+            this.accessibilityHearingBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityHearingBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityHearingBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityHearingBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityHearingBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityHearingBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityHearingBtn.Location = new System.Drawing.Point(3, 1372);
+            this.accessibilityHearingBtn.Name = "accessibilityHearingBtn";
+            this.accessibilityHearingBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityHearingBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityHearingBtn.TabIndex = 28;
+            this.accessibilityHearingBtn.Text = "   🎧  Hearing devices\r\n          Presets, environment sound control, audio routi" +
+    "ng";
+            this.accessibilityHearingBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityHearingBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerCaptionsBtn
+            // acessibilityCaptionsBtn
             // 
-            this.SecondLayerCaptionsBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerCaptionsBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerCaptionsBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerCaptionsBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerCaptionsBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerCaptionsBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerCaptionsBtn.Location = new System.Drawing.Point(2488, 284);
-            this.SecondLayerCaptionsBtn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 12);
-            this.SecondLayerCaptionsBtn.Name = "SecondLayerCaptionsBtn";
-            this.SecondLayerCaptionsBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerCaptionsBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerCaptionsBtn.TabIndex = 29;
-            this.SecondLayerCaptionsBtn.Text = "   💬 Captions\r\n         Styles, live captions";
-            this.SecondLayerCaptionsBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerCaptionsBtn.UseVisualStyleBackColor = false;
+            this.acessibilityCaptionsBtn.BackColor = System.Drawing.Color.White;
+            this.acessibilityCaptionsBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.acessibilityCaptionsBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.acessibilityCaptionsBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.acessibilityCaptionsBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.acessibilityCaptionsBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.acessibilityCaptionsBtn.Location = new System.Drawing.Point(3, 1498);
+            this.acessibilityCaptionsBtn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 12);
+            this.acessibilityCaptionsBtn.Name = "acessibilityCaptionsBtn";
+            this.acessibilityCaptionsBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.acessibilityCaptionsBtn.Size = new System.Drawing.Size(2497, 120);
+            this.acessibilityCaptionsBtn.TabIndex = 29;
+            this.acessibilityCaptionsBtn.Text = "   💬  Captions\r\n          Styles, live captions";
+            this.acessibilityCaptionsBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.acessibilityCaptionsBtn.UseVisualStyleBackColor = false;
             // 
-            // interactionLabel
+            // accessibilityInteractionLabel
             // 
-            this.interactionLabel.AutoSize = true;
-            this.interactionLabel.Font = new System.Drawing.Font("Segoe UI Semibold", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.interactionLabel.Location = new System.Drawing.Point(3, 1495);
-            this.interactionLabel.Margin = new System.Windows.Forms.Padding(3, 0, 3, 12);
-            this.interactionLabel.Name = "interactionLabel";
-            this.interactionLabel.Size = new System.Drawing.Size(154, 38);
-            this.interactionLabel.TabIndex = 30;
-            this.interactionLabel.Text = "Interaction";
+            this.accessibilityInteractionLabel.AutoSize = true;
+            this.accessibilityInteractionLabel.Font = new System.Drawing.Font("Segoe UI Semibold", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityInteractionLabel.Location = new System.Drawing.Point(3, 1630);
+            this.accessibilityInteractionLabel.Margin = new System.Windows.Forms.Padding(3, 0, 3, 12);
+            this.accessibilityInteractionLabel.Name = "accessibilityInteractionLabel";
+            this.accessibilityInteractionLabel.Size = new System.Drawing.Size(154, 38);
+            this.accessibilityInteractionLabel.TabIndex = 30;
+            this.accessibilityInteractionLabel.Text = "Interaction";
             // 
-            // SecondLayerSpeechBtn
+            // accessibilitySpeechBtn
             // 
-            this.SecondLayerSpeechBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerSpeechBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerSpeechBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerSpeechBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerSpeechBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerSpeechBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerSpeechBtn.Location = new System.Drawing.Point(3, 1548);
-            this.SecondLayerSpeechBtn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 12);
-            this.SecondLayerSpeechBtn.Name = "SecondLayerSpeechBtn";
-            this.SecondLayerSpeechBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerSpeechBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerSpeechBtn.TabIndex = 31;
-            this.SecondLayerSpeechBtn.Text = "   🎤Speech\r\n        Voice access, voice typing\r\n";
-            this.SecondLayerSpeechBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerSpeechBtn.UseVisualStyleBackColor = false;
+            this.accessibilitySpeechBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilitySpeechBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilitySpeechBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilitySpeechBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilitySpeechBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilitySpeechBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilitySpeechBtn.Location = new System.Drawing.Point(3, 1683);
+            this.accessibilitySpeechBtn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 12);
+            this.accessibilitySpeechBtn.Name = "accessibilitySpeechBtn";
+            this.accessibilitySpeechBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilitySpeechBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilitySpeechBtn.TabIndex = 31;
+            this.accessibilitySpeechBtn.Text = "   🎤  Speech\r\n          Voice access, voice typing\r\n";
+            this.accessibilitySpeechBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilitySpeechBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerKeyboardBtn
+            // accessibilityKeyboardBtn
             // 
-            this.SecondLayerKeyboardBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerKeyboardBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerKeyboardBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerKeyboardBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerKeyboardBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerKeyboardBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerKeyboardBtn.Location = new System.Drawing.Point(3, 1683);
-            this.SecondLayerKeyboardBtn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 12);
-            this.SecondLayerKeyboardBtn.Name = "SecondLayerKeyboardBtn";
-            this.SecondLayerKeyboardBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerKeyboardBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerKeyboardBtn.TabIndex = 32;
-            this.SecondLayerKeyboardBtn.Text = "   ⌨️ Keyboard\r\n         Sticky, Filter, and Toggle keys, on-screen keyboard";
-            this.SecondLayerKeyboardBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerKeyboardBtn.UseVisualStyleBackColor = false;
+            this.accessibilityKeyboardBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityKeyboardBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityKeyboardBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityKeyboardBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityKeyboardBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityKeyboardBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityKeyboardBtn.Location = new System.Drawing.Point(3, 1818);
+            this.accessibilityKeyboardBtn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 12);
+            this.accessibilityKeyboardBtn.Name = "accessibilityKeyboardBtn";
+            this.accessibilityKeyboardBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityKeyboardBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityKeyboardBtn.TabIndex = 32;
+            this.accessibilityKeyboardBtn.Text = "   ⌨️  Keyboard\r\n          Sticky, Filter, and Toggle keys, on-screen keyboard";
+            this.accessibilityKeyboardBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityKeyboardBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerMouse2Btn
+            // accessibilityMouseBtn
             // 
-            this.SecondLayerMouse2Btn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerMouse2Btn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerMouse2Btn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerMouse2Btn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerMouse2Btn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerMouse2Btn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerMouse2Btn.Location = new System.Drawing.Point(2488, 3);
-            this.SecondLayerMouse2Btn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 12);
-            this.SecondLayerMouse2Btn.Name = "SecondLayerMouse2Btn";
-            this.SecondLayerMouse2Btn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerMouse2Btn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerMouse2Btn.TabIndex = 33;
-            this.SecondLayerMouse2Btn.Text = "   🖱️  Mouse\r\n          Mouse keys, speed, acceleration";
-            this.SecondLayerMouse2Btn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerMouse2Btn.UseVisualStyleBackColor = false;
+            this.accessibilityMouseBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityMouseBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityMouseBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityMouseBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityMouseBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityMouseBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityMouseBtn.Location = new System.Drawing.Point(3, 1953);
+            this.accessibilityMouseBtn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 12);
+            this.accessibilityMouseBtn.Name = "accessibilityMouseBtn";
+            this.accessibilityMouseBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityMouseBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityMouseBtn.TabIndex = 33;
+            this.accessibilityMouseBtn.Text = "   🖱️  Mouse         \r\n          Mouse keys, speed, acceleration";
+            this.accessibilityMouseBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityMouseBtn.UseVisualStyleBackColor = false;
             // 
-            // SecondLayerEyeControlBtn
+            // accessibilityEyeControlBtn
             // 
-            this.SecondLayerEyeControlBtn.BackColor = System.Drawing.Color.White;
-            this.SecondLayerEyeControlBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
-            this.SecondLayerEyeControlBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
-            this.SecondLayerEyeControlBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.SecondLayerEyeControlBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SecondLayerEyeControlBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerEyeControlBtn.Location = new System.Drawing.Point(2488, 138);
-            this.SecondLayerEyeControlBtn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 23);
-            this.SecondLayerEyeControlBtn.Name = "SecondLayerEyeControlBtn";
-            this.SecondLayerEyeControlBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerEyeControlBtn.Size = new System.Drawing.Size(2479, 120);
-            this.SecondLayerEyeControlBtn.TabIndex = 34;
-            this.SecondLayerEyeControlBtn.Text = "   👁️  Eye control\r\n          Eye tracker, text-to-speech";
-            this.SecondLayerEyeControlBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.SecondLayerEyeControlBtn.UseVisualStyleBackColor = false;
+            this.accessibilityEyeControlBtn.BackColor = System.Drawing.Color.White;
+            this.accessibilityEyeControlBtn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(225)))), ((int)(((byte)(225)))));
+            this.accessibilityEyeControlBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(246)))), ((int)(((byte)(246)))));
+            this.accessibilityEyeControlBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.accessibilityEyeControlBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.accessibilityEyeControlBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
+            this.accessibilityEyeControlBtn.Location = new System.Drawing.Point(3, 2088);
+            this.accessibilityEyeControlBtn.Margin = new System.Windows.Forms.Padding(3, 3, 3, 23);
+            this.accessibilityEyeControlBtn.Name = "accessibilityEyeControlBtn";
+            this.accessibilityEyeControlBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.accessibilityEyeControlBtn.Size = new System.Drawing.Size(2497, 120);
+            this.accessibilityEyeControlBtn.TabIndex = 34;
+            this.accessibilityEyeControlBtn.Text = "   👁️  Eye control\r\n          Eye tracker, text-to-speech";
+            this.accessibilityEyeControlBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.accessibilityEyeControlBtn.UseVisualStyleBackColor = false;
             // 
             // AccessibilityUC
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.networkLabel);
+            this.Controls.Add(this.accessibilityLabel);
             this.Controls.Add(this.accessibilityPanel);
             this.Name = "AccessibilityUC";
-            this.Size = new System.Drawing.Size(2497, 1590);
+            this.Size = new System.Drawing.Size(2497, 1698);
             this.accessibilityPanel.ResumeLayout(false);
             this.accessibilityFlowLayoutPanel.ResumeLayout(false);
             this.accessibilityFlowLayoutPanel.PerformLayout();
@@ -434,27 +434,27 @@
 
         #endregion
 
-        private System.Windows.Forms.Label networkLabel;
+        private System.Windows.Forms.Label accessibilityLabel;
         private System.Windows.Forms.Panel accessibilityPanel;
         private System.Windows.Forms.FlowLayoutPanel accessibilityFlowLayoutPanel;
-        private System.Windows.Forms.Button SecondLayerTextBtn;
-        private System.Windows.Forms.Button SecondLayerVisualBtn;
-        private System.Windows.Forms.Button SecondLayerMouseBtn;
-        private System.Windows.Forms.Button SecondLayerCursorBtn;
-        private System.Windows.Forms.Button SecondLayerMagnifierBtn;
-        private System.Windows.Forms.Button SecondLayerColorBtn;
-        private System.Windows.Forms.Button SecondLayerScreenBtn;
-        private System.Windows.Forms.Button SecondLayerContastBtn;
-        private System.Windows.Forms.Button SecondLayerNarratorBtn;
-        private System.Windows.Forms.Label visionBtn;
-        private System.Windows.Forms.Label hearingLabel;
-        private System.Windows.Forms.Button SecondLayerAudioBtn;
-        private System.Windows.Forms.Button SecondLayerHearingBtn;
-        private System.Windows.Forms.Button SecondLayerCaptionsBtn;
-        private System.Windows.Forms.Label interactionLabel;
-        private System.Windows.Forms.Button SecondLayerSpeechBtn;
-        private System.Windows.Forms.Button SecondLayerKeyboardBtn;
-        private System.Windows.Forms.Button SecondLayerMouse2Btn;
-        private System.Windows.Forms.Button SecondLayerEyeControlBtn;
+        private System.Windows.Forms.Button accessibilityTextSizeBtn;
+        private System.Windows.Forms.Button accessibilityVisualEffectsBtn;
+        private System.Windows.Forms.Button accessibilityMousePointerBtn;
+        private System.Windows.Forms.Button accessibilityTextCursorBtn;
+        private System.Windows.Forms.Button accessibilityMagnifierBtn;
+        private System.Windows.Forms.Button accessibilityColorFiltersBtn;
+        private System.Windows.Forms.Button accessibilityScreenTint;
+        private System.Windows.Forms.Button accessibilityContrastThemesBtn;
+        private System.Windows.Forms.Button accessibilityNarratorBtn;
+        private System.Windows.Forms.Label accessibilityVisionLabel;
+        private System.Windows.Forms.Label accessibilityHearingLabel;
+        private System.Windows.Forms.Button accessibilityAudioBtn;
+        private System.Windows.Forms.Button accessibilityHearingBtn;
+        private System.Windows.Forms.Button acessibilityCaptionsBtn;
+        private System.Windows.Forms.Label accessibilityInteractionLabel;
+        private System.Windows.Forms.Button accessibilitySpeechBtn;
+        private System.Windows.Forms.Button accessibilityKeyboardBtn;
+        private System.Windows.Forms.Button accessibilityMouseBtn;
+        private System.Windows.Forms.Button accessibilityEyeControlBtn;
     }
 }

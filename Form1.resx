@@ -117,10 +117,1134 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="&gt;&gt;FirstLayerGamingIcon.Name" xml:space="preserve">
+    <value>FirstLayerGamingIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingIcon.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeIcon.Name" xml:space="preserve">
+    <value>FirstLayerTimeIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeIcon.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccountsIcon.Name" xml:space="preserve">
+    <value>FirstLayerAccountsIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccountsIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccountsIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccountsIcon.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingBtn.Name" xml:space="preserve">
+    <value>FirstLayerGamingBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingBtn.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeBtn.Name" xml:space="preserve">
+    <value>FirstLayerTimeBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeBtn.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccessibilityBtn.Name" xml:space="preserve">
+    <value>FirstLayerAccessibilityBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccessibilityBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccessibilityBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccessibilityBtn.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsIcon.Name" xml:space="preserve">
+    <value>FirstLayerAppsIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsIcon.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationIcon.Name" xml:space="preserve">
+    <value>FirstLayerPersonalizationIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationIcon.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkIcon.Name" xml:space="preserve">
+    <value>FirstLayerNetworkIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkIcon.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothIcon.Name" xml:space="preserve">
+    <value>FirstLayerBluetoothIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothIcon.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemIcon.Name" xml:space="preserve">
+    <value>FirstLayerSystemIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemIcon.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeIcon.Name" xml:space="preserve">
+    <value>FirstLayerHomeIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeIcon.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeBtn.Name" xml:space="preserve">
+    <value>FirstLayerHomeBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeBtn.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;button1.Name" xml:space="preserve">
+    <value>button1</value>
+  </data>
+  <data name="&gt;&gt;button1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button1.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;button1.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;localAccountName.Name" xml:space="preserve">
+    <value>localAccountName</value>
+  </data>
+  <data name="&gt;&gt;localAccountName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;localAccountName.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;localAccountName.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;accountName.Name" xml:space="preserve">
+    <value>accountName</value>
+  </data>
+  <data name="&gt;&gt;accountName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;accountName.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;accountName.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;settingsLabel.Name" xml:space="preserve">
+    <value>settingsLabel</value>
+  </data>
+  <data name="&gt;&gt;settingsLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;settingsLabel.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;settingsLabel.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsBtn.Name" xml:space="preserve">
+    <value>FirstLayerAppsBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsBtn.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationBtn.Name" xml:space="preserve">
+    <value>FirstLayerPersonalizationBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationBtn.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkBtn.Name" xml:space="preserve">
+    <value>FirstLayerNetworkBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkBtn.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothBtn.Name" xml:space="preserve">
+    <value>FirstLayerBluetoothBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothBtn.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemBtn.Name" xml:space="preserve">
+    <value>FirstLayerSystemBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemBtn.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="CategoryPanel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="CategoryPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 3</value>
+  </data>
+  <data name="CategoryPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>507, 1435</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="CategoryPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;CategoryPanel.Name" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;CategoryPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;CategoryPanel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;CategoryPanel.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="FirstLayerGamingIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="FirstLayerGamingIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="FirstLayerGamingIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerGamingIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 1009</value>
+  </data>
+  <data name="FirstLayerGamingIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 56</value>
+  </data>
+  <data name="FirstLayerGamingIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingIcon.Name" xml:space="preserve">
+    <value>FirstLayerGamingIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingIcon.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="FirstLayerTimeIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="FirstLayerTimeIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="FirstLayerTimeIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerTimeIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 923</value>
+  </data>
+  <data name="FirstLayerTimeIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 56</value>
+  </data>
+  <data name="FirstLayerTimeIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeIcon.Name" xml:space="preserve">
+    <value>FirstLayerTimeIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeIcon.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="FirstLayerAccountsIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="FirstLayerAccountsIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="FirstLayerAccountsIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerAccountsIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 836</value>
+  </data>
+  <data name="FirstLayerAccountsIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 56</value>
+  </data>
+  <data name="FirstLayerAccountsIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccountsIcon.Name" xml:space="preserve">
+    <value>FirstLayerAccountsIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccountsIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccountsIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccountsIcon.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="FirstLayerGamingBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerGamingBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="FirstLayerGamingBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 998</value>
+  </data>
+  <data name="FirstLayerGamingBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>20, 0, 0, 0</value>
+  </data>
+  <data name="FirstLayerGamingBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>496, 81</value>
+  </data>
+  <data name="FirstLayerGamingBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="FirstLayerGamingBtn.Text" xml:space="preserve">
+    <value>         Gaming</value>
+  </data>
+  <data name="FirstLayerGamingBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingBtn.Name" xml:space="preserve">
+    <value>FirstLayerGamingBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerGamingBtn.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="FirstLayerTimeBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerTimeBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="FirstLayerTimeBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 911</value>
+  </data>
+  <data name="FirstLayerTimeBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>20, 0, 0, 0</value>
+  </data>
+  <data name="FirstLayerTimeBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>496, 81</value>
+  </data>
+  <data name="FirstLayerTimeBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="FirstLayerTimeBtn.Text" xml:space="preserve">
+    <value>         Time and Language</value>
+  </data>
+  <data name="FirstLayerTimeBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeBtn.Name" xml:space="preserve">
+    <value>FirstLayerTimeBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerTimeBtn.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="FirstLayerAccessibilityBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerAccessibilityBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="FirstLayerAccessibilityBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 823</value>
+  </data>
+  <data name="FirstLayerAccessibilityBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>20, 0, 0, 0</value>
+  </data>
+  <data name="FirstLayerAccessibilityBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>496, 81</value>
+  </data>
+  <data name="FirstLayerAccessibilityBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="FirstLayerAccessibilityBtn.Text" xml:space="preserve">
+    <value>         Accessibility</value>
+  </data>
+  <data name="FirstLayerAccessibilityBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccessibilityBtn.Name" xml:space="preserve">
+    <value>FirstLayerAccessibilityBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccessibilityBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccessibilityBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAccessibilityBtn.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="FirstLayerAppsIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="FirstLayerAppsIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="FirstLayerAppsIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerAppsIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 748</value>
+  </data>
+  <data name="FirstLayerAppsIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 56</value>
+  </data>
+  <data name="FirstLayerAppsIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsIcon.Name" xml:space="preserve">
+    <value>FirstLayerAppsIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsIcon.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="FirstLayerPersonalizationIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="FirstLayerPersonalizationIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="FirstLayerPersonalizationIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerPersonalizationIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 662</value>
+  </data>
+  <data name="FirstLayerPersonalizationIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 56</value>
+  </data>
+  <data name="FirstLayerPersonalizationIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationIcon.Name" xml:space="preserve">
+    <value>FirstLayerPersonalizationIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationIcon.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="FirstLayerNetworkIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="FirstLayerNetworkIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="FirstLayerNetworkIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerNetworkIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 575</value>
+  </data>
+  <data name="FirstLayerNetworkIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 56</value>
+  </data>
+  <data name="FirstLayerNetworkIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkIcon.Name" xml:space="preserve">
+    <value>FirstLayerNetworkIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkIcon.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="FirstLayerBluetoothIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="FirstLayerBluetoothIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="FirstLayerBluetoothIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerBluetoothIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 488</value>
+  </data>
+  <data name="FirstLayerBluetoothIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 56</value>
+  </data>
+  <data name="FirstLayerBluetoothIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothIcon.Name" xml:space="preserve">
+    <value>FirstLayerBluetoothIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothIcon.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="FirstLayerSystemIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="FirstLayerSystemIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="FirstLayerSystemIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerSystemIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 402</value>
+  </data>
+  <data name="FirstLayerSystemIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 56</value>
+  </data>
+  <data name="FirstLayerSystemIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemIcon.Name" xml:space="preserve">
+    <value>FirstLayerSystemIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemIcon.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="FirstLayerHomeIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="FirstLayerHomeIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="FirstLayerHomeIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerHomeIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 327</value>
+  </data>
+  <data name="FirstLayerHomeIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>76, 56</value>
+  </data>
+  <data name="FirstLayerHomeIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeIcon.Name" xml:space="preserve">
+    <value>FirstLayerHomeIcon</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeIcon.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeIcon.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="FirstLayerHomeBtn.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="FirstLayerHomeBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerHomeBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="FirstLayerHomeBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 309</value>
+  </data>
+  <data name="FirstLayerHomeBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>20, 0, 0, 0</value>
+  </data>
+  <data name="FirstLayerHomeBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>496, 81</value>
+  </data>
+  <data name="FirstLayerHomeBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="FirstLayerHomeBtn.Text" xml:space="preserve">
+    <value>       Home</value>
+  </data>
+  <data name="FirstLayerHomeBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeBtn.Name" xml:space="preserve">
+    <value>FirstLayerHomeBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerHomeBtn.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="button1.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="button1.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="button1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>48, 92</value>
+  </data>
+  <data name="button1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>166, 150</value>
+  </data>
+  <data name="button1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button1.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;button1.Name" xml:space="preserve">
+    <value>button1</value>
+  </data>
+  <data name="&gt;&gt;button1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;button1.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;button1.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="localAccountName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="localAccountName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 7.875pt</value>
+  </data>
+  <data name="localAccountName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>260, 170</value>
+  </data>
+  <data name="localAccountName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>143, 28</value>
+  </data>
+  <data name="localAccountName.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="localAccountName.Text" xml:space="preserve">
+    <value>Local Account</value>
+  </data>
+  <data name="&gt;&gt;localAccountName.Name" xml:space="preserve">
+    <value>localAccountName</value>
+  </data>
+  <data name="&gt;&gt;localAccountName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;localAccountName.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;localAccountName.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="accountName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="accountName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display Semib, 10.875pt, style=Bold</value>
+  </data>
+  <data name="accountName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>258, 123</value>
+  </data>
+  <data name="accountName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>164, 38</value>
+  </data>
+  <data name="accountName.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="accountName.Text" xml:space="preserve">
+    <value>John Oates</value>
+  </data>
+  <data name="&gt;&gt;accountName.Name" xml:space="preserve">
+    <value>accountName</value>
+  </data>
+  <data name="&gt;&gt;accountName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;accountName.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;accountName.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="settingsLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="settingsLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 10.125pt</value>
+  </data>
+  <data name="settingsLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>24, 6</value>
+  </data>
+  <data name="settingsLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>113, 36</value>
+  </data>
+  <data name="settingsLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="settingsLabel.Text" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="&gt;&gt;settingsLabel.Name" xml:space="preserve">
+    <value>settingsLabel</value>
+  </data>
+  <data name="&gt;&gt;settingsLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;settingsLabel.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;settingsLabel.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="FirstLayerAppsBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerAppsBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="FirstLayerAppsBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 738</value>
+  </data>
+  <data name="FirstLayerAppsBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>20, 0, 0, 0</value>
+  </data>
+  <data name="FirstLayerAppsBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>496, 81</value>
+  </data>
+  <data name="FirstLayerAppsBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="FirstLayerAppsBtn.Text" xml:space="preserve">
+    <value>         Apps</value>
+  </data>
+  <data name="FirstLayerAppsBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsBtn.Name" xml:space="preserve">
+    <value>FirstLayerAppsBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerAppsBtn.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="FirstLayerPersonalizationBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerPersonalizationBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="FirstLayerPersonalizationBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 650</value>
+  </data>
+  <data name="FirstLayerPersonalizationBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>20, 0, 0, 0</value>
+  </data>
+  <data name="FirstLayerPersonalizationBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>496, 81</value>
+  </data>
+  <data name="FirstLayerPersonalizationBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="FirstLayerPersonalizationBtn.Text" xml:space="preserve">
+    <value>        Personalization</value>
+  </data>
+  <data name="FirstLayerPersonalizationBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationBtn.Name" xml:space="preserve">
+    <value>FirstLayerPersonalizationBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerPersonalizationBtn.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="FirstLayerNetworkBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerNetworkBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="FirstLayerNetworkBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 562</value>
+  </data>
+  <data name="FirstLayerNetworkBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>20, 0, 0, 0</value>
+  </data>
+  <data name="FirstLayerNetworkBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>496, 81</value>
+  </data>
+  <data name="FirstLayerNetworkBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="FirstLayerNetworkBtn.Text" xml:space="preserve">
+    <value>        Network and Internet</value>
+  </data>
+  <data name="FirstLayerNetworkBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkBtn.Name" xml:space="preserve">
+    <value>FirstLayerNetworkBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerNetworkBtn.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="FirstLayerBluetoothBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerBluetoothBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="FirstLayerBluetoothBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 477</value>
+  </data>
+  <data name="FirstLayerBluetoothBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>20, 0, 0, 0</value>
+  </data>
+  <data name="FirstLayerBluetoothBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>494, 81</value>
+  </data>
+  <data name="FirstLayerBluetoothBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="FirstLayerBluetoothBtn.Text" xml:space="preserve">
+    <value>        Bluetooth and Devices</value>
+  </data>
+  <data name="FirstLayerBluetoothBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothBtn.Name" xml:space="preserve">
+    <value>FirstLayerBluetoothBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerBluetoothBtn.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="FirstLayerSystemBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FirstLayerSystemBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="FirstLayerSystemBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 389</value>
+  </data>
+  <data name="FirstLayerSystemBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>20, 0, 0, 0</value>
+  </data>
+  <data name="FirstLayerSystemBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>500, 81</value>
+  </data>
+  <data name="FirstLayerSystemBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="FirstLayerSystemBtn.Text" xml:space="preserve">
+    <value>        System</value>
+  </data>
+  <data name="FirstLayerSystemBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemBtn.Name" xml:space="preserve">
+    <value>FirstLayerSystemBtn</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemBtn.Parent" xml:space="preserve">
+    <value>CategoryPanel</value>
+  </data>
+  <data name="&gt;&gt;FirstLayerSystemBtn.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="mainPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>516, 95</value>
+  </data>
+  <data name="mainPanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="mainPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>2497, 1590</value>
+  </data>
+  <data name="mainPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;mainPanel.Name" xml:space="preserve">
+    <value>mainPanel</value>
+  </data>
+  <data name="&gt;&gt;mainPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;mainPanel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;mainPanel.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="textBox2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 19.875pt</value>
+  </data>
+  <data name="textBox2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>901, 9</value>
+  </data>
+  <data name="textBox2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1149, 78</value>
+  </data>
+  <data name="textBox2.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="&gt;&gt;textBox2.Name" xml:space="preserve">
+    <value>textBox2</value>
+  </data>
+  <data name="&gt;&gt;textBox2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;textBox2.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="searchIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="searchIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="searchIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>822, 3</value>
+  </data>
+  <data name="searchIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>85, 96</value>
+  </data>
+  <data name="searchIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="&gt;&gt;searchIcon.Name" xml:space="preserve">
+    <value>searchIcon</value>
+  </data>
+  <data name="&gt;&gt;searchIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;searchIcon.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;searchIcon.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="globalizationComboBox.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Small, 12pt</value>
+  </data>
+  <data name="globalizationComboBox.Items" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="globalizationComboBox.Items1" xml:space="preserve">
+    <value>Filipino</value>
+  </data>
+  <data name="globalizationComboBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2095, 17</value>
+  </data>
+  <data name="globalizationComboBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>364, 51</value>
+  </data>
+  <data name="globalizationComboBox.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="globalizationComboBox.Text" xml:space="preserve">
+    <value>English (default)</value>
+  </data>
+  <data name="&gt;&gt;globalizationComboBox.Name" xml:space="preserve">
+    <value>globalizationComboBox</value>
+  </data>
+  <data name="&gt;&gt;globalizationComboBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;globalizationComboBox.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;globalizationComboBox.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
   <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>25</value>
   </metadata>
-  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>12, 25</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>2471, 1519</value>
+  </data>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         AAABAAEAAAAAAAEAIAAoIAQAFgAAACgAAAAAAQAAAAIAAAEAIAAAAAAAAAAEAIAlAACAJQAAAAAAAAAA
@@ -4631,5 +5755,14 @@
         ////////////////////////////////////////////////////////////////////////////////
         //////////////////////////////////////////////////8=
 </value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>Form1</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
 </root>

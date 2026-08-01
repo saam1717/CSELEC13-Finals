@@ -117,4 +117,1112 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="homePanel.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="renameLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="renameLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Text Semiligh, 12pt</value>
+  </data>
+  <data name="renameLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>333, 279</value>
+  </data>
+  <data name="renameLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>129, 43</value>
+  </data>
+  <data name="renameLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="renameLabel.Text" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="&gt;&gt;renameLabel.Name" xml:space="preserve">
+    <value>renameLabel</value>
+  </data>
+  <data name="&gt;&gt;renameLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;renameLabel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;renameLabel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="giveFeedbackLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="giveFeedbackLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Text Semiligh, 9pt</value>
+  </data>
+  <data name="giveFeedbackLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>123, 1684</value>
+  </data>
+  <data name="giveFeedbackLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>158, 32</value>
+  </data>
+  <data name="giveFeedbackLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="giveFeedbackLabel.Text" xml:space="preserve">
+    <value>Give feedback</value>
+  </data>
+  <data name="&gt;&gt;giveFeedbackLabel.Name" xml:space="preserve">
+    <value>giveFeedbackLabel</value>
+  </data>
+  <data name="&gt;&gt;giveFeedbackLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;giveFeedbackLabel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;giveFeedbackLabel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="feedbackIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="feedbackIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="feedbackIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="feedbackIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 1666</value>
+  </data>
+  <data name="feedbackIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 72</value>
+  </data>
+  <data name="feedbackIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;feedbackIcon.Name" xml:space="preserve">
+    <value>feedbackIcon</value>
+  </data>
+  <data name="&gt;&gt;feedbackIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;feedbackIcon.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;feedbackIcon.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="getHelpLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="getHelpLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Text Semiligh, 9pt</value>
+  </data>
+  <data name="getHelpLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>124, 1604</value>
+  </data>
+  <data name="getHelpLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>101, 32</value>
+  </data>
+  <data name="getHelpLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="getHelpLabel.Text" xml:space="preserve">
+    <value>Get help</value>
+  </data>
+  <data name="&gt;&gt;getHelpLabel.Name" xml:space="preserve">
+    <value>getHelpLabel</value>
+  </data>
+  <data name="&gt;&gt;getHelpLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;getHelpLabel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;getHelpLabel.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="helpIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="helpIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="helpIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="helpIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 1585</value>
+  </data>
+  <data name="helpIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>78, 75</value>
+  </data>
+  <data name="helpIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;helpIcon.Name" xml:space="preserve">
+    <value>helpIcon</value>
+  </data>
+  <data name="&gt;&gt;helpIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;helpIcon.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;helpIcon.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="updateCheckLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="updateCheckLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Text Semiligh, 7.875pt</value>
+  </data>
+  <data name="updateCheckLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1397, 248</value>
+  </data>
+  <data name="updateCheckLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>253, 28</value>
+  </data>
+  <data name="updateCheckLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="updateCheckLabel.Text" xml:space="preserve">
+    <value>Last checked: 4 hours ago</value>
+  </data>
+  <data name="&gt;&gt;updateCheckLabel.Name" xml:space="preserve">
+    <value>updateCheckLabel</value>
+  </data>
+  <data name="&gt;&gt;updateCheckLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;updateCheckLabel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;updateCheckLabel.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="windowsUpdateIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="windowsUpdateIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="windowsUpdateIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="windowsUpdateIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1333, 206</value>
+  </data>
+  <data name="windowsUpdateIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 58</value>
+  </data>
+  <data name="windowsUpdateIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;windowsUpdateIcon.Name" xml:space="preserve">
+    <value>windowsUpdateIcon</value>
+  </data>
+  <data name="&gt;&gt;windowsUpdateIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;windowsUpdateIcon.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;windowsUpdateIcon.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="windowsLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="windowsLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 10.125pt, style=Bold</value>
+  </data>
+  <data name="windowsLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1396, 200</value>
+  </data>
+  <data name="windowsLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>232, 36</value>
+  </data>
+  <data name="windowsLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="windowsLabel.Text" xml:space="preserve">
+    <value>Windows Update</value>
+  </data>
+  <data name="&gt;&gt;windowsLabel.Name" xml:space="preserve">
+    <value>windowsLabel</value>
+  </data>
+  <data name="&gt;&gt;windowsLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;windowsLabel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;windowsLabel.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="ethernetIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="ethernetIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="ethernetIcon.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="ethernetIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1007, 206</value>
+  </data>
+  <data name="ethernetIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 58</value>
+  </data>
+  <data name="ethernetIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;ethernetIcon.Name" xml:space="preserve">
+    <value>ethernetIcon</value>
+  </data>
+  <data name="&gt;&gt;ethernetIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ethernetIcon.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;ethernetIcon.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="connectedLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="connectedLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Text Semiligh, 7.875pt</value>
+  </data>
+  <data name="connectedLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1080, 245</value>
+  </data>
+  <data name="connectedLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 28</value>
+  </data>
+  <data name="connectedLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="connectedLabel.Text" xml:space="preserve">
+    <value>Connected</value>
+  </data>
+  <data name="&gt;&gt;connectedLabel.Name" xml:space="preserve">
+    <value>connectedLabel</value>
+  </data>
+  <data name="&gt;&gt;connectedLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;connectedLabel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;connectedLabel.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="ethernetLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="ethernetLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 10.125pt, style=Bold</value>
+  </data>
+  <data name="ethernetLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1079, 198</value>
+  </data>
+  <data name="ethernetLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>124, 36</value>
+  </data>
+  <data name="ethernetLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="ethernetLabel.Text" xml:space="preserve">
+    <value>Ethernet</value>
+  </data>
+  <data name="&gt;&gt;ethernetLabel.Name" xml:space="preserve">
+    <value>ethernetLabel</value>
+  </data>
+  <data name="&gt;&gt;ethernetLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ethernetLabel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;ethernetLabel.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="installedAppsBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 10.125pt</value>
+  </data>
+  <data name="installedAppsBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 171</value>
+  </data>
+  <data name="installedAppsBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>775, 130</value>
+  </data>
+  <data name="installedAppsBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="installedAppsBtn.Text" xml:space="preserve">
+    <value>  ☰   Installed apps                                                                                   &gt;</value>
+  </data>
+  <data name="installedAppsBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;installedAppsBtn.Name" xml:space="preserve">
+    <value>installedAppsBtn</value>
+  </data>
+  <data name="&gt;&gt;installedAppsBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;installedAppsBtn.Parent" xml:space="preserve">
+    <value>recommendedPanel</value>
+  </data>
+  <data name="&gt;&gt;installedAppsBtn.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="powerBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 10.125pt</value>
+  </data>
+  <data name="powerBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 298</value>
+  </data>
+  <data name="powerBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>775, 130</value>
+  </data>
+  <data name="powerBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="powerBtn.Text" xml:space="preserve">
+    <value>   ⏻   Power and battery                                                                        &gt;</value>
+  </data>
+  <data name="powerBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;powerBtn.Name" xml:space="preserve">
+    <value>powerBtn</value>
+  </data>
+  <data name="&gt;&gt;powerBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;powerBtn.Parent" xml:space="preserve">
+    <value>recommendedPanel</value>
+  </data>
+  <data name="&gt;&gt;powerBtn.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="mousePointerBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 10.125pt</value>
+  </data>
+  <data name="mousePointerBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 424</value>
+  </data>
+  <data name="mousePointerBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>775, 130</value>
+  </data>
+  <data name="mousePointerBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="mousePointerBtn.Text" xml:space="preserve">
+    <value>   🖱️   Mouse pointer and touch                                                       &gt;</value>
+  </data>
+  <data name="mousePointerBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;mousePointerBtn.Name" xml:space="preserve">
+    <value>mousePointerBtn</value>
+  </data>
+  <data name="&gt;&gt;mousePointerBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;mousePointerBtn.Parent" xml:space="preserve">
+    <value>recommendedPanel</value>
+  </data>
+  <data name="&gt;&gt;mousePointerBtn.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="recommendedDesc.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="recommendedDesc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Text Semiligh, 9pt</value>
+  </data>
+  <data name="recommendedDesc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>31, 113</value>
+  </data>
+  <data name="recommendedDesc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>387, 32</value>
+  </data>
+  <data name="recommendedDesc.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="recommendedDesc.Text" xml:space="preserve">
+    <value>Recent and commonly used settings</value>
+  </data>
+  <data name="&gt;&gt;recommendedDesc.Name" xml:space="preserve">
+    <value>recommendedDesc</value>
+  </data>
+  <data name="&gt;&gt;recommendedDesc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;recommendedDesc.Parent" xml:space="preserve">
+    <value>recommendedPanel</value>
+  </data>
+  <data name="&gt;&gt;recommendedDesc.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="recommendedLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="recommendedLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Small Semibol, 13.875pt, style=Bold</value>
+  </data>
+  <data name="recommendedLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 46</value>
+  </data>
+  <data name="recommendedLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>428, 49</value>
+  </data>
+  <data name="recommendedLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="recommendedLabel.Text" xml:space="preserve">
+    <value>Recommended settings</value>
+  </data>
+  <data name="&gt;&gt;recommendedLabel.Name" xml:space="preserve">
+    <value>recommendedLabel</value>
+  </data>
+  <data name="&gt;&gt;recommendedLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;recommendedLabel.Parent" xml:space="preserve">
+    <value>recommendedPanel</value>
+  </data>
+  <data name="&gt;&gt;recommendedLabel.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="recommendedPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>795, 415</value>
+  </data>
+  <data name="recommendedPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>775, 554</value>
+  </data>
+  <data name="recommendedPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;recommendedPanel.Name" xml:space="preserve">
+    <value>recommendedPanel</value>
+  </data>
+  <data name="&gt;&gt;recommendedPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;recommendedPanel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;recommendedPanel.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="colorComboBox.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 10.125pt</value>
+  </data>
+  <data name="colorComboBox.Items" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="colorComboBox.Items1" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="colorComboBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>522, 529</value>
+  </data>
+  <data name="colorComboBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 44</value>
+  </data>
+  <data name="colorComboBox.TabIndex" type="System.Int32, mscorlib">
+    <value>24</value>
+  </data>
+  <data name="colorComboBox.Text" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="&gt;&gt;colorComboBox.Name" xml:space="preserve">
+    <value>colorComboBox</value>
+  </data>
+  <data name="&gt;&gt;colorComboBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;colorComboBox.Parent" xml:space="preserve">
+    <value>personalizePanel</value>
+  </data>
+  <data name="&gt;&gt;colorComboBox.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="colorModeBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 10.125pt</value>
+  </data>
+  <data name="colorModeBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 490</value>
+  </data>
+  <data name="colorModeBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>734, 130</value>
+  </data>
+  <data name="colorModeBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>22</value>
+  </data>
+  <data name="colorModeBtn.Text" xml:space="preserve">
+    <value> 🎨   Color Mode</value>
+  </data>
+  <data name="colorModeBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;colorModeBtn.Name" xml:space="preserve">
+    <value>colorModeBtn</value>
+  </data>
+  <data name="&gt;&gt;colorModeBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;colorModeBtn.Parent" xml:space="preserve">
+    <value>personalizePanel</value>
+  </data>
+  <data name="&gt;&gt;colorModeBtn.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="winIcon6.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="winIcon6.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="winIcon6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>442, 303</value>
+  </data>
+  <data name="winIcon6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>199, 158</value>
+  </data>
+  <data name="winIcon6.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="&gt;&gt;winIcon6.Name" xml:space="preserve">
+    <value>winIcon6</value>
+  </data>
+  <data name="&gt;&gt;winIcon6.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;winIcon6.Parent" xml:space="preserve">
+    <value>personalizePanel</value>
+  </data>
+  <data name="&gt;&gt;winIcon6.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="winIcon5.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="winIcon5.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="winIcon5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>237, 303</value>
+  </data>
+  <data name="winIcon5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>199, 158</value>
+  </data>
+  <data name="winIcon5.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="&gt;&gt;winIcon5.Name" xml:space="preserve">
+    <value>winIcon5</value>
+  </data>
+  <data name="&gt;&gt;winIcon5.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;winIcon5.Parent" xml:space="preserve">
+    <value>personalizePanel</value>
+  </data>
+  <data name="&gt;&gt;winIcon5.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="winIcon4.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="winIcon4.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="winIcon4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 303</value>
+  </data>
+  <data name="winIcon4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>199, 158</value>
+  </data>
+  <data name="winIcon4.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="&gt;&gt;winIcon4.Name" xml:space="preserve">
+    <value>winIcon4</value>
+  </data>
+  <data name="&gt;&gt;winIcon4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;winIcon4.Parent" xml:space="preserve">
+    <value>personalizePanel</value>
+  </data>
+  <data name="&gt;&gt;winIcon4.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="winIcon2.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="winIcon2.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="winIcon2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>237, 139</value>
+  </data>
+  <data name="winIcon2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>199, 158</value>
+  </data>
+  <data name="winIcon2.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;winIcon2.Name" xml:space="preserve">
+    <value>winIcon2</value>
+  </data>
+  <data name="&gt;&gt;winIcon2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;winIcon2.Parent" xml:space="preserve">
+    <value>personalizePanel</value>
+  </data>
+  <data name="&gt;&gt;winIcon2.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="winIcon3.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="winIcon3.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="winIcon3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>443, 139</value>
+  </data>
+  <data name="winIcon3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>199, 158</value>
+  </data>
+  <data name="winIcon3.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="winIcon3.Text" xml:space="preserve">
+    <value>Z</value>
+  </data>
+  <data name="&gt;&gt;winIcon3.Name" xml:space="preserve">
+    <value>winIcon3</value>
+  </data>
+  <data name="&gt;&gt;winIcon3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;winIcon3.Parent" xml:space="preserve">
+    <value>personalizePanel</value>
+  </data>
+  <data name="&gt;&gt;winIcon3.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="winIcon1.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="winIcon1.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="winIcon1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 139</value>
+  </data>
+  <data name="winIcon1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>199, 158</value>
+  </data>
+  <data name="winIcon1.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;winIcon1.Name" xml:space="preserve">
+    <value>winIcon1</value>
+  </data>
+  <data name="&gt;&gt;winIcon1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;winIcon1.Parent" xml:space="preserve">
+    <value>personalizePanel</value>
+  </data>
+  <data name="&gt;&gt;winIcon1.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="personalizeLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="personalizeLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Small Semibol, 13.875pt, style=Bold</value>
+  </data>
+  <data name="personalizeLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 42</value>
+  </data>
+  <data name="personalizeLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>427, 49</value>
+  </data>
+  <data name="personalizeLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="personalizeLabel.Text" xml:space="preserve">
+    <value>Personalize your device</value>
+  </data>
+  <data name="&gt;&gt;personalizeLabel.Name" xml:space="preserve">
+    <value>personalizeLabel</value>
+  </data>
+  <data name="&gt;&gt;personalizeLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;personalizeLabel.Parent" xml:space="preserve">
+    <value>personalizePanel</value>
+  </data>
+  <data name="&gt;&gt;personalizeLabel.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="personalizePanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 908</value>
+  </data>
+  <data name="personalizePanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>734, 620</value>
+  </data>
+  <data name="personalizePanel.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;personalizePanel.Name" xml:space="preserve">
+    <value>personalizePanel</value>
+  </data>
+  <data name="&gt;&gt;personalizePanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;personalizePanel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;personalizePanel.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="ownerPCLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="ownerPCLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Text Semiligh, 12pt</value>
+  </data>
+  <data name="ownerPCLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>333, 236</value>
+  </data>
+  <data name="ownerPCLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>210, 43</value>
+  </data>
+  <data name="ownerPCLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="ownerPCLabel.Text" xml:space="preserve">
+    <value>deeznuts's PC</value>
+  </data>
+  <data name="&gt;&gt;ownerPCLabel.Name" xml:space="preserve">
+    <value>ownerPCLabel</value>
+  </data>
+  <data name="&gt;&gt;ownerPCLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ownerPCLabel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;ownerPCLabel.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="windows11Label.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="windows11Label.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 13.875pt, style=Bold</value>
+  </data>
+  <data name="windows11Label.Location" type="System.Drawing.Point, System.Drawing">
+    <value>332, 187</value>
+  </data>
+  <data name="windows11Label.Size" type="System.Drawing.Size, System.Drawing">
+    <value>232, 49</value>
+  </data>
+  <data name="windows11Label.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="windows11Label.Text" xml:space="preserve">
+    <value>Windows 11 </value>
+  </data>
+  <data name="&gt;&gt;windows11Label.Name" xml:space="preserve">
+    <value>windows11Label</value>
+  </data>
+  <data name="&gt;&gt;windows11Label.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;windows11Label.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;windows11Label.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="windows11Icon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="windows11Icon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="windows11Icon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>31, 174</value>
+  </data>
+  <data name="windows11Icon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>253, 155</value>
+  </data>
+  <data name="windows11Icon.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;windows11Icon.Name" xml:space="preserve">
+    <value>windows11Icon</value>
+  </data>
+  <data name="&gt;&gt;windows11Icon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;windows11Icon.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;windows11Icon.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="SignInBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 10.125pt</value>
+  </data>
+  <data name="SignInBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 358</value>
+  </data>
+  <data name="SignInBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>223, 58</value>
+  </data>
+  <data name="SignInBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="SignInBtn.Text" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="&gt;&gt;SignInBtn.Name" xml:space="preserve">
+    <value>SignInBtn</value>
+  </data>
+  <data name="&gt;&gt;SignInBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SignInBtn.Parent" xml:space="preserve">
+    <value>microsoftPanel</value>
+  </data>
+  <data name="&gt;&gt;SignInBtn.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="microsoftApps.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="microsoftApps.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="microsoftApps.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="microsoftApps.Location" type="System.Drawing.Point, System.Drawing">
+    <value>30, 243</value>
+  </data>
+  <data name="microsoftApps.Size" type="System.Drawing.Size, System.Drawing">
+    <value>422, 58</value>
+  </data>
+  <data name="microsoftApps.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;microsoftApps.Name" xml:space="preserve">
+    <value>microsoftApps</value>
+  </data>
+  <data name="&gt;&gt;microsoftApps.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;microsoftApps.Parent" xml:space="preserve">
+    <value>microsoftPanel</value>
+  </data>
+  <data name="&gt;&gt;microsoftApps.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="microsoftDesc.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="microsoftDesc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 7.875pt</value>
+  </data>
+  <data name="microsoftDesc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>24, 177</value>
+  </data>
+  <data name="microsoftDesc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>583, 28</value>
+  </data>
+  <data name="microsoftDesc.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="microsoftDesc.Text" xml:space="preserve">
+    <value>Sign in to connect your favorite Microsoft apps to your device
+</value>
+  </data>
+  <data name="&gt;&gt;microsoftDesc.Name" xml:space="preserve">
+    <value>microsoftDesc</value>
+  </data>
+  <data name="&gt;&gt;microsoftDesc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;microsoftDesc.Parent" xml:space="preserve">
+    <value>microsoftPanel</value>
+  </data>
+  <data name="&gt;&gt;microsoftDesc.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="microsoftIcon.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="microsoftIcon.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="microsoftIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 21</value>
+  </data>
+  <data name="microsoftIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 57</value>
+  </data>
+  <data name="microsoftIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;microsoftIcon.Name" xml:space="preserve">
+    <value>microsoftIcon</value>
+  </data>
+  <data name="&gt;&gt;microsoftIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;microsoftIcon.Parent" xml:space="preserve">
+    <value>microsoftPanel</value>
+  </data>
+  <data name="&gt;&gt;microsoftIcon.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="microsoftLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="microsoftLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Small Semibol, 13.875pt, style=Bold</value>
+  </data>
+  <data name="microsoftLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 113</value>
+  </data>
+  <data name="microsoftLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>619, 49</value>
+  </data>
+  <data name="microsoftLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="microsoftLabel.Text" xml:space="preserve">
+    <value>It's all here with Microsoft account</value>
+  </data>
+  <data name="&gt;&gt;microsoftLabel.Name" xml:space="preserve">
+    <value>microsoftLabel</value>
+  </data>
+  <data name="&gt;&gt;microsoftLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;microsoftLabel.Parent" xml:space="preserve">
+    <value>microsoftPanel</value>
+  </data>
+  <data name="&gt;&gt;microsoftLabel.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="microsoftPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 415</value>
+  </data>
+  <data name="microsoftPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>734, 460</value>
+  </data>
+  <data name="microsoftPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;microsoftPanel.Name" xml:space="preserve">
+    <value>microsoftPanel</value>
+  </data>
+  <data name="&gt;&gt;microsoftPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;microsoftPanel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;microsoftPanel.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="homeLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="homeLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 19.875pt, style=Bold</value>
+  </data>
+  <data name="homeLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>19, 28</value>
+  </data>
+  <data name="homeLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>176, 71</value>
+  </data>
+  <data name="homeLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="homeLabel.Text" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="&gt;&gt;homeLabel.Name" xml:space="preserve">
+    <value>homeLabel</value>
+  </data>
+  <data name="&gt;&gt;homeLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;homeLabel.Parent" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;homeLabel.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="homePanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="homePanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>2497, 1590</value>
+  </data>
+  <data name="homePanel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;homePanel.Name" xml:space="preserve">
+    <value>homePanel</value>
+  </data>
+  <data name="&gt;&gt;homePanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;homePanel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;homePanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>12, 25</value>
+  </data>
+  <data name="$this.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.Size" type="System.Drawing.Size, System.Drawing">
+    <value>2503, 1596</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>HomeUC</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.UserControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
 </root>

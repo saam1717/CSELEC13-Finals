@@ -482,7 +482,7 @@
             // 
             this.checkedLabel.AutoSize = true;
             this.checkedLabel.Font = new System.Drawing.Font("Segoe UI Variable Text Semiligh", 7.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkedLabel.Location = new System.Drawing.Point(1366, 242);
+            this.checkedLabel.Location = new System.Drawing.Point(1523, 248);
             this.checkedLabel.Name = "checkedLabel";
             this.checkedLabel.Size = new System.Drawing.Size(253, 28);
             this.checkedLabel.TabIndex = 29;
@@ -496,7 +496,7 @@
             this.windowsUpdateIcon.Enabled = false;
             this.windowsUpdateIcon.FlatAppearance.BorderSize = 0;
             this.windowsUpdateIcon.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.windowsUpdateIcon.Location = new System.Drawing.Point(1302, 209);
+            this.windowsUpdateIcon.Location = new System.Drawing.Point(1459, 209);
             this.windowsUpdateIcon.Name = "windowsUpdateIcon";
             this.windowsUpdateIcon.Size = new System.Drawing.Size(57, 58);
             this.windowsUpdateIcon.TabIndex = 28;
@@ -507,7 +507,7 @@
             // 
             this.windowsLabel.AutoSize = true;
             this.windowsLabel.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.windowsLabel.Location = new System.Drawing.Point(1365, 201);
+            this.windowsLabel.Location = new System.Drawing.Point(1522, 199);
             this.windowsLabel.Name = "windowsLabel";
             this.windowsLabel.Size = new System.Drawing.Size(232, 36);
             this.windowsLabel.TabIndex = 27;
