@@ -18,6 +18,10 @@ namespace CSELEC13_Finals
         UIControl.NetUC network = new UIControl.NetUC();
         UIControl.PersonaUC personalization = new UIControl.PersonaUC();
         UIControl.HomeUC home = new UIControl.HomeUC();
+        UIControl.AppUC app = new UIControl.AppUC();
+        UIControl.AccessibilityUC accessibility = new UIControl.AccessibilityUC();
+        UIControl.GamingUC gaming = new UIControl.GamingUC();
+        UIControl.TimeLangUC time = new UIControl.TimeLangUC();
 
 
         public Form1()
@@ -46,7 +50,9 @@ namespace CSELEC13_Finals
 
         private void button1_Click(object sender, EventArgs e)
         {
-
+            mainPanel.Controls.Clear();
+            mainPanel.Controls.Add(app);
+            app.Dock = DockStyle.Fill;
         }
 
         private void CategoryPanel_Paint(object sender, PaintEventArgs e)
@@ -100,17 +106,28 @@ namespace CSELEC13_Finals
 
         private void button2_Click(object sender, EventArgs e)
         {
-
+            mainPanel.Controls.Clear();
+            mainPanel.Controls.Add(accessibility);
+            accessibility.Dock = DockStyle.Fill;
         }
 
         private void button4_Click(object sender, EventArgs e)
         {
-
+            mainPanel.Controls.Clear();
+            mainPanel.Controls.Add(gaming);
+            gaming.Dock = DockStyle.Fill;
         }
 
         private void settingsPicturebox_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void FirstLayerTimeBtn_Click(object sender, EventArgs e)
+        {
+            mainPanel.Controls.Clear();
+            mainPanel.Controls.Add(time);
+            time.Dock = DockStyle.Fill;
         }
     }
 }
