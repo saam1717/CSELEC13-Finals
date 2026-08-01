@@ -27,8 +27,22 @@ namespace CSELEC13_Finals
         public Form1()
         {
             InitializeComponent();
+            LoadUserControls();
             this.Load += Form1_Load;
 
+        }
+
+        private void LoadUserControls()
+        {
+            system = new UIControl.SysUC();
+            bluetooth = new UIControl.BtUC();
+            network = new UIControl.NetUC();
+            personalization = new UIControl.PersonaUC();
+            home = new UIControl.HomeUC();
+            app = new UIControl.AppUC();
+            accessibility = new UIControl.AccessibilityUC();
+            gaming = new UIControl.GamingUC();
+            time = new UIControl.TimeLangUC();
         }
 
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
@@ -144,9 +158,6 @@ namespace CSELEC13_Finals
                     culture = "en";
                     break;
                 case 1:
-                    culture = "en";
-                    break;
-                case 2:
                     culture = "fil";
                     break;
                 default:
@@ -159,6 +170,7 @@ namespace CSELEC13_Finals
 
             this.Controls.Clear();
             InitializeComponent();
+            LoadUserControls(); // <-- rebuild UserControls under the new culture
         }
     }
 }

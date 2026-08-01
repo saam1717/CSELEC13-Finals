@@ -117,4 +117,532 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="&gt;&gt;bluetoothLabel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="SecondLayerMouseBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 326</value>
+  </data>
+  <data name="SecondLayerPrintersBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="SecondLayerMobileBtn.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerAutoplayBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="SecondLayerDevicesBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>13, 0, 0, 0</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerMobileBtn.Name" xml:space="preserve">
+    <value>SecondLayerMobileBtn</value>
+  </data>
+  <data name="SecondLayerKeyboardBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="SecondLayerAutoplayBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="SecondLayerMouseBtn.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="SecondLayerMouseBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1067, 77</value>
+  </data>
+  <data name="SecondLayerKeyboardBtn.Text" xml:space="preserve">
+    <value>   ⌨️   Keyboard
+           Typing, autocorrect, touch keyboard</value>
+  </data>
+  <data name="SecondLayerKeyboardBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="SecondLayerCamerasBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="SecondLayerUsbBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="SecondLayerMouseBtn.Text" xml:space="preserve">
+    <value>   🖱️   Mouse
+           Mga button, bilis ng mouse pointer, scrolling</value>
+  </data>
+  <data name="SecondLayerDevicesBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="addDeviceBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>165, 38</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="addDeviceBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="SecondLayerCamerasBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;devicesPanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerPrintersBtn.Parent" xml:space="preserve">
+    <value>BluetoohFlowLayoutPanel</value>
+  </data>
+  <data name="BluetoohFlowLayoutPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="SecondLayerKeyboardBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="SecondLayerAutoplayBtn.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="addDeviceBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="SecondLayerMouseBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="SecondLayerCamerasBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>13, 0, 0, 0</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerUsbBtn.Name" xml:space="preserve">
+    <value>SecondLayerUsbBtn</value>
+  </data>
+  <data name="&gt;&gt;BluetoohFlowLayoutPanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;BluetoohFlowLayoutPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BluetoohFlowLayoutPanel.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BluetoohFlowLayoutPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 2</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerKeyboardBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="$this.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1090, 742</value>
+  </data>
+  <data name="bluetoothLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>337, 46</value>
+  </data>
+  <data name="SecondLayerCamerasBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1067, 77</value>
+  </data>
+  <data name="SecondLayerMobileBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="SecondLayerUsbBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerMobileBtn.Parent" xml:space="preserve">
+    <value>BluetoohFlowLayoutPanel</value>
+  </data>
+  <data name="addDeviceBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>873, 15</value>
+  </data>
+  <data name="SecondLayerMouseBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerUsbBtn.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="BluetoohFlowLayoutPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1090, 625</value>
+  </data>
+  <data name="&gt;&gt;BluetoohFlowLayoutPanel.Name" xml:space="preserve">
+    <value>BluetoohFlowLayoutPanel</value>
+  </data>
+  <data name="SecondLayerDevicesBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1067, 77</value>
+  </data>
+  <data name="&gt;&gt;bluetoothLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="SecondLayerKeyboardBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1067, 77</value>
+  </data>
+  <data name="devicesPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>22</value>
+  </data>
+  <data name="BluetoothPanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="devicesPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1067, 77</value>
+  </data>
+  <data name="SecondLayerPenWindowsBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>13, 0, 0, 0</value>
+  </data>
+  <data name="SecondLayerCamerasBtn.Text" xml:space="preserve">
+    <value>   📷   Mga Camera
+          Mga nakakonektang camera, mga default na setting ng imahe</value>
+  </data>
+  <data name="BluetoothPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 115</value>
+  </data>
+  <data name="SecondLayerUsbBtn.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerPenWindowsBtn.Parent" xml:space="preserve">
+    <value>BluetoohFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;devicesPanel.Parent" xml:space="preserve">
+    <value>BluetoohFlowLayoutPanel</value>
+  </data>
+  <data name="SecondLayerPenWindowsBtn.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="SecondLayerPenWindowsBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1067, 77</value>
+  </data>
+  <data name="BluetoohFlowLayoutPanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerUsbBtn.Parent" xml:space="preserve">
+    <value>BluetoohFlowLayoutPanel</value>
+  </data>
+  <data name="bluetoothLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="SecondLayerAutoplayBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="SecondLayerPrintersBtn.Text" xml:space="preserve">
+    <value>   🖨️   Mga Printer at Scanner
+           Mga preference</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerKeyboardBtn.Name" xml:space="preserve">
+    <value>SecondLayerKeyboardBtn</value>
+  </data>
+  <data name="SecondLayerAutoplayBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="SecondLayerMobileBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>13, 0, 0, 0</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerAutoplayBtn.Parent" xml:space="preserve">
+    <value>BluetoohFlowLayoutPanel</value>
+  </data>
+  <data name="SecondLayerUsbBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>13, 0, 0, 0</value>
+  </data>
+  <data name="SecondLayerPrintersBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1067, 77</value>
+  </data>
+  <data name="SecondLayerAutoplayBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>13, 0, 0, 0</value>
+  </data>
+  <data name="SecondLayerPrintersBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="devicesPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 2</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerUsbBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>8, 16</value>
+  </data>
+  <data name="SecondLayerPenWindowsBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="SecondLayerCamerasBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>BtUC</value>
+  </data>
+  <data name="SecondLayerMobileBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;addDeviceBtn.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;devicesPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerPenWindowsBtn.Name" xml:space="preserve">
+    <value>SecondLayerPenWindowsBtn</value>
+  </data>
+  <data name="SecondLayerDevicesBtn.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerAutoplayBtn.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="BluetoothPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1090, 627</value>
+  </data>
+  <data name="SecondLayerPenWindowsBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 488</value>
+  </data>
+  <data name="&gt;&gt;devicesPanel.Name" xml:space="preserve">
+    <value>devicesPanel</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerMobileBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="bluetoothLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 0, 2, 0</value>
+  </data>
+  <data name="&gt;&gt;addDeviceBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerPrintersBtn.Name" xml:space="preserve">
+    <value>SecondLayerPrintersBtn</value>
+  </data>
+  <data name="&gt;&gt;bluetoothLabel.Name" xml:space="preserve">
+    <value>bluetoothLabel</value>
+  </data>
+  <data name="SecondLayerPrintersBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>13, 0, 0, 0</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerMouseBtn.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="SecondLayerAutoplayBtn.Text" xml:space="preserve">
+    <value>   ▶️    AutoPlay
+            Mga default para sa removable drive at memory card</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerDevicesBtn.Name" xml:space="preserve">
+    <value>SecondLayerDevicesBtn</value>
+  </data>
+  <data name="SecondLayerPenWindowsBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="SecondLayerCamerasBtn.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="SecondLayerKeyboardBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 407</value>
+  </data>
+  <data name="SecondLayerMobileBtn.Text" xml:space="preserve">
+    <value>   📱   Mga Mobile Device
+          Agad na ma-access ang iyong mga mobile device mula sa iyong PC</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerKeyboardBtn.Parent" xml:space="preserve">
+    <value>BluetoohFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;addDeviceBtn.Name" xml:space="preserve">
+    <value>addDeviceBtn</value>
+  </data>
+  <data name="&gt;&gt;BluetoothPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerCamerasBtn.Name" xml:space="preserve">
+    <value>SecondLayerCamerasBtn</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerMouseBtn.Parent" xml:space="preserve">
+    <value>BluetoohFlowLayoutPanel</value>
+  </data>
+  <data name="SecondLayerUsbBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="bluetoothLabel.Text" xml:space="preserve">
+    <value>Bluetooth at Devices</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerMobileBtn.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="SecondLayerAutoplayBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 569</value>
+  </data>
+  <data name="SecondLayerPenWindowsBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="devicesPanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="SecondLayerDevicesBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="addDeviceBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Variable Display, 10.125pt</value>
+  </data>
+  <data name="SecondLayerMobileBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerMouseBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;bluetoothLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="SecondLayerMouseBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>13, 0, 0, 0</value>
+  </data>
+  <data name="&gt;&gt;BluetoothPanel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="SecondLayerMobileBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="SecondLayerPenWindowsBtn.Text" xml:space="preserve">
+    <value>   🖋️   Pen at Windows Ink
+           Right-handed o left-handed, mga shortcut ng pen button, handwriting</value>
+  </data>
+  <data name="SecondLayerKeyboardBtn.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>13, 0, 0, 0</value>
+  </data>
+  <data name="SecondLayerUsbBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 650</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="SecondLayerPrintersBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 83</value>
+  </data>
+  <data name="&gt;&gt;BluetoothPanel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="SecondLayerDevicesBtn.Text" xml:space="preserve">
+    <value>   
+   💻   Devices
+           Bluetooth, printers, mouse                                                                                                  
+ 
+</value>
+  </data>
+  <data name="SecondLayerAutoplayBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="SecondLayerMouseBtn.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="SecondLayerPrintersBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="BluetoothPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerPenWindowsBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;BluetoohFlowLayoutPanel.Parent" xml:space="preserve">
+    <value>BluetoothPanel</value>
+  </data>
+  <data name="&gt;&gt;addDeviceBtn.Parent" xml:space="preserve">
+    <value>devicesPanel</value>
+  </data>
+  <data name="bluetoothLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 19.875pt, style=Bold</value>
+  </data>
+  <data name="SecondLayerPrintersBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;BluetoothPanel.Name" xml:space="preserve">
+    <value>BluetoothPanel</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerMouseBtn.Name" xml:space="preserve">
+    <value>SecondLayerMouseBtn</value>
+  </data>
+  <data name="SecondLayerDevicesBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="SecondLayerUsbBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="SecondLayerDevicesBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="SecondLayerKeyboardBtn.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="SecondLayerUsbBtn.Text" xml:space="preserve">
+    <value>  🔌   USB
+         Mga notification, USB battery saver</value>
+  </data>
+  <data name="SecondLayerDevicesBtn.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerCamerasBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="SecondLayerUsbBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1067, 77</value>
+  </data>
+  <data name="SecondLayerDevicesBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, -4</value>
+  </data>
+  <data name="SecondLayerMobileBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 164</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerPenWindowsBtn.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="addDeviceBtn.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="SecondLayerCamerasBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 245</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerPrintersBtn.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerDevicesBtn.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="SecondLayerAutoplayBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1067, 77</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerCamerasBtn.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.UserControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerKeyboardBtn.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="SecondLayerCamerasBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerDevicesBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="addDeviceBtn.Text" xml:space="preserve">
+    <value>Add device</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerAutoplayBtn.Name" xml:space="preserve">
+    <value>SecondLayerAutoplayBtn</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerCamerasBtn.Parent" xml:space="preserve">
+    <value>BluetoohFlowLayoutPanel</value>
+  </data>
+  <data name="SecondLayerPrintersBtn.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
+  </data>
+  <data name="SecondLayerMobileBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1067, 77</value>
+  </data>
+  <data name="SecondLayerKeyboardBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="SecondLayerPenWindowsBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="bluetoothLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 17</value>
+  </data>
+  <data name="SecondLayerMouseBtn.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerDevicesBtn.Parent" xml:space="preserve">
+    <value>devicesPanel</value>
+  </data>
+  <data name="&gt;&gt;SecondLayerPrintersBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="bluetoothLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
 </root>

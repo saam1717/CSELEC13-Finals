@@ -131,11 +131,23 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="UIControl\AccessibilityUC.fil.resx">
+      <DependentUpon>AccessibilityUC.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UIControl\AccessibilityUC.resx">
       <DependentUpon>AccessibilityUC.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="UIControl\AppUC.en.resx">
+      <DependentUpon>AppUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIControl\AppUC.fil.resx">
+      <DependentUpon>AppUC.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UIControl\AppUC.resx">
       <DependentUpon>AppUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIControl\BtUC.en.resx">
+      <DependentUpon>BtUC.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="UIControl\BtUC.resx">
       <DependentUpon>BtUC.cs</DependentUpon>
@@ -157,6 +169,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="UIControl\SysUC.resx">
       <DependentUpon>SysUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIControl\TimeLangUC.fil.resx">
+      <DependentUpon>TimeLangUC.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="UIControl\TimeLangUC.resx">
       <DependentUpon>TimeLangUC.cs</DependentUpon>
