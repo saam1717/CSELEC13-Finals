@@ -31,6 +31,11 @@ namespace CSELEC13_Finals
 
         }
 
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
 
 
         private void Form1_Load(object sender, EventArgs e)
@@ -45,7 +50,7 @@ namespace CSELEC13_Finals
 
         private void FirstLayerDisplayBtn_Click(object sender, EventArgs e)
         {
-          
+
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -128,6 +133,32 @@ namespace CSELEC13_Finals
             mainPanel.Controls.Clear();
             mainPanel.Controls.Add(time);
             time.Dock = DockStyle.Fill;
+        }
+
+        private void comboBox1_SelectedIndexChanged_1(object sender, EventArgs e)
+        {
+            string culture;
+            switch (comboBox1.SelectedIndex)
+            {
+                case 0:
+                    culture = "en";
+                    break;
+                case 1:
+                    culture = "en";
+                    break;
+                case 2:
+                    culture = "fil";
+                    break;
+                default:
+                    culture = "en";
+                    break;
+            }
+
+            Thread.CurrentThread.CurrentUICulture = new System.Globalization.CultureInfo(culture);
+            Thread.CurrentThread.CurrentCulture = new System.Globalization.CultureInfo(culture);
+
+            this.Controls.Clear();
+            InitializeComponent();
         }
     }
 }

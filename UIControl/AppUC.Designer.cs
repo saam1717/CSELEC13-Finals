@@ -61,7 +61,7 @@
             this.panel1.Controls.Add(this.flowLayoutPanel1);
             this.panel1.Location = new System.Drawing.Point(0, 115);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1090, 686);
+            this.panel1.Size = new System.Drawing.Size(1090, 627);
             this.panel1.TabIndex = 24;
             // 
             // flowLayoutPanel1
@@ -78,7 +78,7 @@
             this.flowLayoutPanel1.Controls.Add(this.button8);
             this.flowLayoutPanel1.Location = new System.Drawing.Point(0, 3);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(1090, 680);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(1090, 624);
             this.flowLayoutPanel1.TabIndex = 0;
             // 
             // SecondLayerEthernetBtn
@@ -95,7 +95,7 @@
             this.SecondLayerEthernetBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.SecondLayerEthernetBtn.Size = new System.Drawing.Size(1060, 77);
             this.SecondLayerEthernetBtn.TabIndex = 1;
-            this.SecondLayerEthernetBtn.Text = "Installed apps\r\nUninstall and manage apps on your PC";
+            this.SecondLayerEthernetBtn.Text = "Naka-install na Apps\nI-uninstall at pamahalaan ang mga app sa iyong PC";
             this.SecondLayerEthernetBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerEthernetBtn.UseVisualStyleBackColor = false;
             // 
@@ -113,7 +113,8 @@
             this.button1.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.button1.Size = new System.Drawing.Size(1060, 77);
             this.button1.TabIndex = 2;
-            this.button1.Text = "Advanced app settings\r\nChoose where to get apps, archive apps, uninstall updates";
+            this.button1.Text = "Advanced na Setting ng App\nPiliin kung saan kukuha ng mga app, i-archive ang mga " +
+    "app, i-uninstall ang mga update";
             this.button1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.button1.UseVisualStyleBackColor = false;
             // 
@@ -131,7 +132,7 @@
             this.button2.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.button2.Size = new System.Drawing.Size(1060, 77);
             this.button2.TabIndex = 3;
-            this.button2.Text = "Default apps\r\nDefaults for file and link types, other defaults\r\n";
+            this.button2.Text = "Mga Default na App\nMga default para sa file at link type, iba pang default";
             this.button2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.button2.UseVisualStyleBackColor = false;
             // 
@@ -149,7 +150,8 @@
             this.button3.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.button3.Size = new System.Drawing.Size(1060, 77);
             this.button3.TabIndex = 4;
-            this.button3.Text = "Actions\r\nWindows can recommend actions from these apps.";
+            this.button3.Text = "Mga Aksyon\nMaaaring magrekomenda ang Windows ng mga aksyon mula sa mga app na ito" +
+    ".";
             this.button3.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.button3.UseVisualStyleBackColor = false;
             // 
@@ -167,7 +169,7 @@
             this.button4.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.button4.Size = new System.Drawing.Size(1060, 77);
             this.button4.TabIndex = 5;
-            this.button4.Text = "Offline maps\r\nDownloads, storage location, map updates";
+            this.button4.Text = "Offline Maps\nMga download, lokasyon ng storage, update ng mapa";
             this.button4.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.button4.UseVisualStyleBackColor = false;
             // 
@@ -185,7 +187,8 @@
             this.button5.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.button5.Size = new System.Drawing.Size(1060, 77);
             this.button5.TabIndex = 6;
-            this.button5.Text = "Apps for websites\r\nWebsites that can open in an app instead of a browser";
+            this.button5.Text = "Mga App para sa Websites\nMga website na maaaring buksan sa isang app sa halip na " +
+    "browser";
             this.button5.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.button5.UseVisualStyleBackColor = false;
             // 
@@ -203,7 +206,7 @@
             this.button6.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.button6.Size = new System.Drawing.Size(1060, 77);
             this.button6.TabIndex = 7;
-            this.button6.Text = "Video playback\r\nVideo adjustments, HDR streaming, battery options";
+            this.button6.Text = "Video Playback\nMga pagsasaayos sa video, HDR streaming, mga opsyon sa baterya";
             this.button6.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.button6.UseVisualStyleBackColor = false;
             // 
@@ -221,7 +224,7 @@
             this.button7.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.button7.Size = new System.Drawing.Size(1060, 77);
             this.button7.TabIndex = 8;
-            this.button7.Text = "Startup\r\nApps that start automatically when you sign in";
+            this.button7.Text = "Startup\nMga app na awtomatikong nagsisimula kapag nag-sign in ka";
             this.button7.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.button7.UseVisualStyleBackColor = false;
             // 
@@ -239,7 +242,7 @@
             this.button8.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.button8.Size = new System.Drawing.Size(1060, 77);
             this.button8.TabIndex = 9;
-            this.button8.Text = "Resume\r\nContinue work across devices";
+            this.button8.Text = "Resume\nIpagpatuloy ang trabaho sa iba\'t ibang device";
             this.button8.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.button8.UseVisualStyleBackColor = false;
             // 
@@ -251,7 +254,7 @@
             this.Controls.Add(this.panel1);
             this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "AppUC";
-            this.Size = new System.Drawing.Size(1090, 801);
+            this.Size = new System.Drawing.Size(1090, 742);
             this.panel1.ResumeLayout(false);
             this.flowLayoutPanel1.ResumeLayout(false);
             this.ResumeLayout(false);

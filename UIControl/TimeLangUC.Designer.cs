@@ -51,7 +51,7 @@
             this.panel1.Controls.Add(this.flowLayoutPanel1);
             this.panel1.Location = new System.Drawing.Point(0, 203);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1090, 598);
+            this.panel1.Size = new System.Drawing.Size(1090, 539);
             this.panel1.TabIndex = 25;
             // 
             // flowLayoutPanel1
@@ -63,7 +63,7 @@
             this.flowLayoutPanel1.Controls.Add(this.button3);
             this.flowLayoutPanel1.Location = new System.Drawing.Point(0, 3);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(1090, 595);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(1090, 536);
             this.flowLayoutPanel1.TabIndex = 0;
             // 
             // SecondLayerEthernetBtn
@@ -80,7 +80,8 @@
             this.SecondLayerEthernetBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.SecondLayerEthernetBtn.Size = new System.Drawing.Size(1060, 77);
             this.SecondLayerEthernetBtn.TabIndex = 1;
-            this.SecondLayerEthernetBtn.Text = "Date and time\r\nTime zones, automatic clock settings, calendar display";
+            this.SecondLayerEthernetBtn.Text = "Petsa at Oras\r\nMga time zone, awtomatikong setting ng orasan, display ng kalendar" +
+    "yo";
             this.SecondLayerEthernetBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerEthernetBtn.UseVisualStyleBackColor = false;
             // 
@@ -98,8 +99,8 @@
             this.button1.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.button1.Size = new System.Drawing.Size(1060, 77);
             this.button1.TabIndex = 2;
-            this.button1.Text = "Language and region\r\nWindows display language, preferred languages, regional form" +
-    "ats";
+            this.button1.Text = "Wika at Rehiyon\r\nDisplay language ng Windows, mga gustong wika, mga regional form" +
+    "at";
             this.button1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.button1.UseVisualStyleBackColor = false;
             // 
@@ -117,7 +118,7 @@
             this.button2.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.button2.Size = new System.Drawing.Size(1060, 77);
             this.button2.TabIndex = 3;
-            this.button2.Text = "Typing\r\nTouch keyboard, text suggestions, preferences";
+            this.button2.Text = "Pag-type\r\nTouch keyboard, mga mungkahi sa text, mga preference\r\n";
             this.button2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.button2.UseVisualStyleBackColor = false;
             // 
@@ -135,7 +136,8 @@
             this.button3.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
             this.button3.Size = new System.Drawing.Size(1060, 77);
             this.button3.TabIndex = 4;
-            this.button3.Text = "Speech\r\nSpeech language, speech recognition microphone setup, voices";
+            this.button3.Text = "Speech\nWika ng pagsasalita, pag-set up ng microphone para sa speech recognition, " +
+    "mga boses";
             this.button3.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.button3.UseVisualStyleBackColor = false;
             // 
@@ -159,9 +161,9 @@
             this.label2.Location = new System.Drawing.Point(12, 159);
             this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(199, 23);
+            this.label2.Size = new System.Drawing.Size(189, 23);
             this.label2.TabIndex = 27;
-            this.label2.Text = "Saturday, August 1, 2026";
+            this.label2.Text = "Sabado, Agosto 1, 2026";
             // 
             // label3
             // 
@@ -193,9 +195,9 @@
             this.label5.Location = new System.Drawing.Point(959, 124);
             this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(75, 28);
+            this.label5.Size = new System.Drawing.Size(85, 28);
             this.label5.TabIndex = 30;
-            this.label5.Text = "Region";
+            this.label5.Text = "Rehiyon";
             // 
             // label6
             // 
@@ -216,9 +218,9 @@
             this.networkLabel.Location = new System.Drawing.Point(8, 16);
             this.networkLabel.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.networkLabel.Name = "networkLabel";
-            this.networkLabel.Size = new System.Drawing.Size(323, 46);
+            this.networkLabel.Size = new System.Drawing.Size(218, 46);
             this.networkLabel.TabIndex = 32;
-            this.networkLabel.Text = "Time and Language";
+            this.networkLabel.Text = "Oras at Wika";
             // 
             // TimeLangUC
             // 
@@ -233,7 +235,7 @@
             this.Controls.Add(this.label1);
             this.Controls.Add(this.panel1);
             this.Name = "TimeLangUC";
-            this.Size = new System.Drawing.Size(1090, 801);
+            this.Size = new System.Drawing.Size(1090, 742);
             this.panel1.ResumeLayout(false);
             this.flowLayoutPanel1.ResumeLayout(false);
             this.ResumeLayout(false);

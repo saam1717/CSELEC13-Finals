@@ -109,6 +109,15 @@
     <Compile Include="UIControl\TimeLangUC.Designer.cs">
       <DependentUpon>TimeLangUC.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Form1.en-US.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.en.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.fil.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
@@ -130,6 +139,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="UIControl\BtUC.resx">
       <DependentUpon>BtUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIControl\GamingUC.fil.resx">
+      <DependentUpon>GamingUC.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="UIControl\GamingUC.resx">
       <DependentUpon>GamingUC.cs</DependentUpon>

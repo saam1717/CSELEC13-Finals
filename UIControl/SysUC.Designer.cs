@@ -51,15 +51,15 @@
             this.SystemPanel = new System.Windows.Forms.Panel();
             this.renameLabel = new System.Windows.Forms.Label();
             this.checkedLabel = new System.Windows.Forms.Label();
-            this.windowsUpdateIcon = new System.Windows.Forms.Button();
             this.windowsLabel = new System.Windows.Forms.Label();
-            this.microsoftLogo = new System.Windows.Forms.Button();
             this.benefitLabel = new System.Windows.Forms.Label();
             this.microsoftLabel = new System.Windows.Forms.Label();
             this.ownerLabel = new System.Windows.Forms.Label();
             this.windowsTextLabel = new System.Windows.Forms.Label();
-            this.windowsIcon = new System.Windows.Forms.Button();
             this.systemLabel = new System.Windows.Forms.Label();
+            this.windowsUpdateIcon = new System.Windows.Forms.Button();
+            this.microsoftLogo = new System.Windows.Forms.Button();
+            this.windowsIcon = new System.Windows.Forms.Button();
             this.SystemFlowLayoutPanel.SuspendLayout();
             this.SystemPanel.SuspendLayout();
             this.SuspendLayout();
@@ -89,9 +89,10 @@
             this.SystemFlowLayoutPanel.Controls.Add(this.SecondLayerAboutBtn);
             this.SystemFlowLayoutPanel.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SystemFlowLayoutPanel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SystemFlowLayoutPanel.Location = new System.Drawing.Point(3, 385);
+            this.SystemFlowLayoutPanel.Location = new System.Drawing.Point(2, 246);
+            this.SystemFlowLayoutPanel.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SystemFlowLayoutPanel.Name = "SystemFlowLayoutPanel";
-            this.SystemFlowLayoutPanel.Size = new System.Drawing.Size(1635, 866);
+            this.SystemFlowLayoutPanel.Size = new System.Drawing.Size(1090, 496);
             this.SystemFlowLayoutPanel.TabIndex = 19;
             // 
             // SecondLayerDisplayBtn
@@ -102,12 +103,14 @@
             this.SecondLayerDisplayBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerDisplayBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerDisplayBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerDisplayBtn.Location = new System.Drawing.Point(3, 3);
+            this.SecondLayerDisplayBtn.Location = new System.Drawing.Point(2, 2);
+            this.SecondLayerDisplayBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerDisplayBtn.Name = "SecondLayerDisplayBtn";
-            this.SecondLayerDisplayBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerDisplayBtn.Size = new System.Drawing.Size(1601, 120);
+            this.SecondLayerDisplayBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerDisplayBtn.Size = new System.Drawing.Size(1067, 77);
             this.SecondLayerDisplayBtn.TabIndex = 0;
-            this.SecondLayerDisplayBtn.Text = "   💻   Display\n           Monitors, brightness, night light, display profile";
+            this.SecondLayerDisplayBtn.Text = "   💻   Display\r\n           Mga monitor, brightness, night light, display profile" +
+    "";
             this.SecondLayerDisplayBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerDisplayBtn.UseVisualStyleBackColor = false;
             // 
@@ -119,12 +122,13 @@
             this.SecondLayerSoundBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerSoundBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerSoundBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerSoundBtn.Location = new System.Drawing.Point(3, 129);
+            this.SecondLayerSoundBtn.Location = new System.Drawing.Point(2, 83);
+            this.SecondLayerSoundBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerSoundBtn.Name = "SecondLayerSoundBtn";
-            this.SecondLayerSoundBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerSoundBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerSoundBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerSoundBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerSoundBtn.TabIndex = 1;
-            this.SecondLayerSoundBtn.Text = "   🔊   Sound\r\n           Volume levels, output, input, sound devices";
+            this.SecondLayerSoundBtn.Text = "   🔊   Sound\r\n           Antas ng volume, output, input, mga sound device";
             this.SecondLayerSoundBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerSoundBtn.UseVisualStyleBackColor = false;
             // 
@@ -136,12 +140,14 @@
             this.SecondLayerNotificationsBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerNotificationsBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerNotificationsBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerNotificationsBtn.Location = new System.Drawing.Point(3, 265);
+            this.SecondLayerNotificationsBtn.Location = new System.Drawing.Point(2, 170);
+            this.SecondLayerNotificationsBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerNotificationsBtn.Name = "SecondLayerNotificationsBtn";
-            this.SecondLayerNotificationsBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerNotificationsBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerNotificationsBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerNotificationsBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerNotificationsBtn.TabIndex = 2;
-            this.SecondLayerNotificationsBtn.Text = "   🔔   Notifications\r\n           Alerts from apps and system, do not disturb";
+            this.SecondLayerNotificationsBtn.Text = "   🔔   Notifications\r\n           Mga alerto mula sa mga app at system, do not di" +
+    "sturb";
             this.SecondLayerNotificationsBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerNotificationsBtn.UseVisualStyleBackColor = false;
             // 
@@ -153,12 +159,13 @@
             this.SecondLayerFocusBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerFocusBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerFocusBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerFocusBtn.Location = new System.Drawing.Point(3, 401);
+            this.SecondLayerFocusBtn.Location = new System.Drawing.Point(2, 257);
+            this.SecondLayerFocusBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerFocusBtn.Name = "SecondLayerFocusBtn";
-            this.SecondLayerFocusBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerFocusBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerFocusBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerFocusBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerFocusBtn.TabIndex = 3;
-            this.SecondLayerFocusBtn.Text = "   🌀   Focus\r\n           Reduce distractions";
+            this.SecondLayerFocusBtn.Text = "   🌀   Focus\r\n           Bawasan ang mga distraction";
             this.SecondLayerFocusBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerFocusBtn.UseVisualStyleBackColor = false;
             // 
@@ -170,13 +177,14 @@
             this.SecondLayerPowerBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerPowerBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerPowerBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerPowerBtn.Location = new System.Drawing.Point(3, 537);
+            this.SecondLayerPowerBtn.Location = new System.Drawing.Point(2, 344);
+            this.SecondLayerPowerBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerPowerBtn.Name = "SecondLayerPowerBtn";
-            this.SecondLayerPowerBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerPowerBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerPowerBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerPowerBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerPowerBtn.TabIndex = 4;
-            this.SecondLayerPowerBtn.Text = "   ⏻    Power and Battery\r\n           Screen and sleep, battery usage, power mode" +
-    ", energy saver";
+            this.SecondLayerPowerBtn.Text = "   ⏻    Power and Battery\r\n           Screen at sleep, paggamit ng baterya, power" +
+    " mode, energy saver";
             this.SecondLayerPowerBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerPowerBtn.UseVisualStyleBackColor = false;
             // 
@@ -188,12 +196,14 @@
             this.SecondLayerStorageBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerStorageBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerStorageBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerStorageBtn.Location = new System.Drawing.Point(3, 673);
+            this.SecondLayerStorageBtn.Location = new System.Drawing.Point(2, 431);
+            this.SecondLayerStorageBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerStorageBtn.Name = "SecondLayerStorageBtn";
-            this.SecondLayerStorageBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerStorageBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerStorageBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerStorageBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerStorageBtn.TabIndex = 5;
-            this.SecondLayerStorageBtn.Text = "   💾   Storage\r\n           Storage space, drives, configuration rules";
+            this.SecondLayerStorageBtn.Text = "   💾   Storage\r\n           Espasyo ng storage, mga drive, mga tuntunin sa config" +
+    "uration";
             this.SecondLayerStorageBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerStorageBtn.UseVisualStyleBackColor = false;
             // 
@@ -205,12 +215,14 @@
             this.SecondLayerNearbyBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerNearbyBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerNearbyBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerNearbyBtn.Location = new System.Drawing.Point(3, 809);
+            this.SecondLayerNearbyBtn.Location = new System.Drawing.Point(2, 518);
+            this.SecondLayerNearbyBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerNearbyBtn.Name = "SecondLayerNearbyBtn";
-            this.SecondLayerNearbyBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerNearbyBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerNearbyBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerNearbyBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerNearbyBtn.TabIndex = 6;
-            this.SecondLayerNearbyBtn.Text = "   📤   Nearby Sharing\r\n           Discoverability, received files location";
+            this.SecondLayerNearbyBtn.Text = "   📤   Nearby Sharing\r\n           Discoverability, lokasyon ng mga natanggap na " +
+    "file";
             this.SecondLayerNearbyBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerNearbyBtn.UseVisualStyleBackColor = false;
             // 
@@ -222,13 +234,14 @@
             this.SecondLayerMultitaskingBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerMultitaskingBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerMultitaskingBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerMultitaskingBtn.Location = new System.Drawing.Point(3, 945);
+            this.SecondLayerMultitaskingBtn.Location = new System.Drawing.Point(2, 605);
+            this.SecondLayerMultitaskingBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerMultitaskingBtn.Name = "SecondLayerMultitaskingBtn";
-            this.SecondLayerMultitaskingBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerMultitaskingBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerMultitaskingBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerMultitaskingBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerMultitaskingBtn.TabIndex = 8;
-            this.SecondLayerMultitaskingBtn.Text = "   🗂️   Multitasking           \r\n           Snap windows, desktops, task switchi" +
-    "ng";
+            this.SecondLayerMultitaskingBtn.Text = "   🗂️   Multitasking           \r\n           Snap windows, desktops, pagpapalit n" +
+    "g task";
             this.SecondLayerMultitaskingBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerMultitaskingBtn.UseVisualStyleBackColor = false;
             // 
@@ -240,13 +253,14 @@
             this.SecondLayerAdvancedBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerAdvancedBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerAdvancedBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerAdvancedBtn.Location = new System.Drawing.Point(3, 1081);
+            this.SecondLayerAdvancedBtn.Location = new System.Drawing.Point(2, 692);
+            this.SecondLayerAdvancedBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerAdvancedBtn.Name = "SecondLayerAdvancedBtn";
-            this.SecondLayerAdvancedBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerAdvancedBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerAdvancedBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerAdvancedBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerAdvancedBtn.TabIndex = 9;
-            this.SecondLayerAdvancedBtn.Text = "   🛠️   Advanced\r\n           These settings are intended for development use onl" +
-    "y";
+            this.SecondLayerAdvancedBtn.Text = "   🛠️   Advanced\r\n           Ang mga setting na ito ay para sa development use l" +
+    "amang";
             this.SecondLayerAdvancedBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerAdvancedBtn.UseVisualStyleBackColor = false;
             this.SecondLayerAdvancedBtn.Click += new System.EventHandler(this.SecondLayerDevelopersBtn_Click);
@@ -259,12 +273,14 @@
             this.SecondLayerActivationBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerActivationBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerActivationBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerActivationBtn.Location = new System.Drawing.Point(3, 1217);
+            this.SecondLayerActivationBtn.Location = new System.Drawing.Point(2, 779);
+            this.SecondLayerActivationBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerActivationBtn.Name = "SecondLayerActivationBtn";
-            this.SecondLayerActivationBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerActivationBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerActivationBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerActivationBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerActivationBtn.TabIndex = 10;
-            this.SecondLayerActivationBtn.Text = "   ✅   Activation\r\n           Activation state, subscriptions, product key";
+            this.SecondLayerActivationBtn.Text = "   ✅   Activation\r\n           Katayuan ng activation, mga subscription, product k" +
+    "ey";
             this.SecondLayerActivationBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerActivationBtn.UseVisualStyleBackColor = false;
             // 
@@ -276,13 +292,14 @@
             this.SecondLayerTroubleshootBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerTroubleshootBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerTroubleshootBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerTroubleshootBtn.Location = new System.Drawing.Point(3, 1353);
+            this.SecondLayerTroubleshootBtn.Location = new System.Drawing.Point(2, 866);
+            this.SecondLayerTroubleshootBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerTroubleshootBtn.Name = "SecondLayerTroubleshootBtn";
-            this.SecondLayerTroubleshootBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerTroubleshootBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerTroubleshootBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerTroubleshootBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerTroubleshootBtn.TabIndex = 11;
-            this.SecondLayerTroubleshootBtn.Text = "   🔧   Troubleshoot\r\n           Recommended troubleshooters, preferences, histor" +
-    "y";
+            this.SecondLayerTroubleshootBtn.Text = "   🔧   Troubleshoot\r\n           Mga rekomendadong troubleshooter, preference, hi" +
+    "story";
             this.SecondLayerTroubleshootBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerTroubleshootBtn.UseVisualStyleBackColor = false;
             // 
@@ -294,12 +311,13 @@
             this.SecondLayerRecoveryBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerRecoveryBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerRecoveryBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerRecoveryBtn.Location = new System.Drawing.Point(3, 1489);
+            this.SecondLayerRecoveryBtn.Location = new System.Drawing.Point(2, 953);
+            this.SecondLayerRecoveryBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerRecoveryBtn.Name = "SecondLayerRecoveryBtn";
-            this.SecondLayerRecoveryBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerRecoveryBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerRecoveryBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerRecoveryBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerRecoveryBtn.TabIndex = 12;
-            this.SecondLayerRecoveryBtn.Text = "   ↩️    Recovery\r\n          Reset, advanced startup, go back";
+            this.SecondLayerRecoveryBtn.Text = "   ↩️    Recovery\r\n          Mag-reset, advanced startup, bumalik";
             this.SecondLayerRecoveryBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerRecoveryBtn.UseVisualStyleBackColor = false;
             // 
@@ -311,13 +329,14 @@
             this.SecondLayerProjectingBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerProjectingBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerProjectingBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerProjectingBtn.Location = new System.Drawing.Point(3, 1625);
+            this.SecondLayerProjectingBtn.Location = new System.Drawing.Point(2, 1040);
+            this.SecondLayerProjectingBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerProjectingBtn.Name = "SecondLayerProjectingBtn";
-            this.SecondLayerProjectingBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerProjectingBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerProjectingBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerProjectingBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerProjectingBtn.TabIndex = 13;
-            this.SecondLayerProjectingBtn.Text = "  🖥️   Projecting to this PC\r\n          Permissions, pairing PIN, discoverabilit" +
-    "y";
+            this.SecondLayerProjectingBtn.Text = "  🖥️   Pag-project sa PC na ito\r\n          Mga pahintulot, pairing PIN, discover" +
+    "ability";
             this.SecondLayerProjectingBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerProjectingBtn.UseVisualStyleBackColor = false;
             // 
@@ -329,12 +348,14 @@
             this.SecondLayerRemoteBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerRemoteBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerRemoteBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerRemoteBtn.Location = new System.Drawing.Point(3, 1761);
+            this.SecondLayerRemoteBtn.Location = new System.Drawing.Point(2, 1127);
+            this.SecondLayerRemoteBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerRemoteBtn.Name = "SecondLayerRemoteBtn";
-            this.SecondLayerRemoteBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerRemoteBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerRemoteBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerRemoteBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerRemoteBtn.TabIndex = 14;
-            this.SecondLayerRemoteBtn.Text = "  🔀   Remote Desktop\r\n          Remote Desktop users, connection permissions";
+            this.SecondLayerRemoteBtn.Text = "  🔀   Remote Desktop\r\n          Mga user ng Remote Desktop, mga pahintulot sa ko" +
+    "neksyon";
             this.SecondLayerRemoteBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerRemoteBtn.UseVisualStyleBackColor = false;
             // 
@@ -346,12 +367,13 @@
             this.SecondLayerClipboardBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerClipboardBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerClipboardBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerClipboardBtn.Location = new System.Drawing.Point(3, 1897);
+            this.SecondLayerClipboardBtn.Location = new System.Drawing.Point(2, 1214);
+            this.SecondLayerClipboardBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerClipboardBtn.Name = "SecondLayerClipboardBtn";
-            this.SecondLayerClipboardBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerClipboardBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerClipboardBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerClipboardBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerClipboardBtn.TabIndex = 15;
-            this.SecondLayerClipboardBtn.Text = "   📋  Clipboard\r\n          Cut and copy history, sync, clear";
+            this.SecondLayerClipboardBtn.Text = "   📋  Clipboard\r\n          History ng cut at copy, sync, i-clear";
             this.SecondLayerClipboardBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerClipboardBtn.UseVisualStyleBackColor = false;
             // 
@@ -363,13 +385,14 @@
             this.SecondLayerSystemCompBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerSystemCompBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerSystemCompBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerSystemCompBtn.Location = new System.Drawing.Point(3, 2033);
+            this.SecondLayerSystemCompBtn.Location = new System.Drawing.Point(2, 1301);
+            this.SecondLayerSystemCompBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerSystemCompBtn.Name = "SecondLayerSystemCompBtn";
-            this.SecondLayerSystemCompBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerSystemCompBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerSystemCompBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerSystemCompBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerSystemCompBtn.TabIndex = 16;
-            this.SecondLayerSystemCompBtn.Text = "   ⚙️  System Components\r\n          Manage system components that are preinstalle" +
-    "d on Windows";
+            this.SecondLayerSystemCompBtn.Text = "   ⚙️  System Components\r\n          Pamahalaan ang mga system component na paunan" +
+    "g naka-install sa Windows";
             this.SecondLayerSystemCompBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerSystemCompBtn.UseVisualStyleBackColor = false;
             // 
@@ -381,12 +404,14 @@
             this.SecondLayerAICompBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerAICompBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerAICompBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerAICompBtn.Location = new System.Drawing.Point(3, 2169);
+            this.SecondLayerAICompBtn.Location = new System.Drawing.Point(2, 1388);
+            this.SecondLayerAICompBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerAICompBtn.Name = "SecondLayerAICompBtn";
-            this.SecondLayerAICompBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerAICompBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerAICompBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerAICompBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerAICompBtn.TabIndex = 17;
-            this.SecondLayerAICompBtn.Text = "   ✨ AI Components\r\n         View AI Components that are installed on your PC";
+            this.SecondLayerAICompBtn.Text = "   ✨ AI Components\r\n         Tingnan ang mga AI Component na naka-install sa iyon" +
+    "g PC";
             this.SecondLayerAICompBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerAICompBtn.UseVisualStyleBackColor = false;
             // 
@@ -398,12 +423,13 @@
             this.SecondLayerOptionalBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerOptionalBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerOptionalBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerOptionalBtn.Location = new System.Drawing.Point(3, 2305);
+            this.SecondLayerOptionalBtn.Location = new System.Drawing.Point(2, 1475);
+            this.SecondLayerOptionalBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerOptionalBtn.Name = "SecondLayerOptionalBtn";
-            this.SecondLayerOptionalBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerOptionalBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerOptionalBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerOptionalBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerOptionalBtn.TabIndex = 18;
-            this.SecondLayerOptionalBtn.Text = "   ➕ Optional Features\r\n         Extra functionality for your device";
+            this.SecondLayerOptionalBtn.Text = "   ➕ Optional Features\r\n         Karagdagang functionality para sa iyong device";
             this.SecondLayerOptionalBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerOptionalBtn.UseVisualStyleBackColor = false;
             // 
@@ -415,12 +441,14 @@
             this.SecondLayerAboutBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SecondLayerAboutBtn.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SecondLayerAboutBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
-            this.SecondLayerAboutBtn.Location = new System.Drawing.Point(3, 2441);
+            this.SecondLayerAboutBtn.Location = new System.Drawing.Point(2, 1562);
+            this.SecondLayerAboutBtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SecondLayerAboutBtn.Name = "SecondLayerAboutBtn";
-            this.SecondLayerAboutBtn.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.SecondLayerAboutBtn.Size = new System.Drawing.Size(1601, 130);
+            this.SecondLayerAboutBtn.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.SecondLayerAboutBtn.Size = new System.Drawing.Size(1067, 83);
             this.SecondLayerAboutBtn.TabIndex = 19;
-            this.SecondLayerAboutBtn.Text = "   ℹ️ About\r\n         Device specifications, rename PC, Windows Specifications";
+            this.SecondLayerAboutBtn.Text = "   ℹ️ About\r\n         Mga detalye ng device, palitan ang pangalan ng PC, Windows " +
+    "Specifications";
             this.SecondLayerAboutBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SecondLayerAboutBtn.UseVisualStyleBackColor = false;
             // 
@@ -442,8 +470,9 @@
             this.SystemPanel.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SystemPanel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(32)))));
             this.SystemPanel.Location = new System.Drawing.Point(0, 0);
+            this.SystemPanel.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.SystemPanel.Name = "SystemPanel";
-            this.SystemPanel.Size = new System.Drawing.Size(1632, 1248);
+            this.SystemPanel.Size = new System.Drawing.Size(1088, 742);
             this.SystemPanel.TabIndex = 20;
             // 
             // renameLabel
@@ -451,9 +480,10 @@
             this.renameLabel.AutoSize = true;
             this.renameLabel.Font = new System.Drawing.Font("Segoe UI Variable Text Semiligh", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.renameLabel.ForeColor = System.Drawing.Color.MediumBlue;
-            this.renameLabel.Location = new System.Drawing.Point(338, 280);
+            this.renameLabel.Location = new System.Drawing.Point(225, 179);
+            this.renameLabel.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.renameLabel.Name = "renameLabel";
-            this.renameLabel.Size = new System.Drawing.Size(129, 43);
+            this.renameLabel.Size = new System.Drawing.Size(81, 27);
             this.renameLabel.TabIndex = 30;
             this.renameLabel.Text = "Rename";
             // 
@@ -461,11 +491,78 @@
             // 
             this.checkedLabel.AutoSize = true;
             this.checkedLabel.Font = new System.Drawing.Font("Segoe UI Variable Text Semiligh", 7.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkedLabel.Location = new System.Drawing.Point(1366, 242);
+            this.checkedLabel.Location = new System.Drawing.Point(911, 155);
+            this.checkedLabel.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.checkedLabel.Name = "checkedLabel";
-            this.checkedLabel.Size = new System.Drawing.Size(253, 28);
+            this.checkedLabel.Size = new System.Drawing.Size(131, 19);
             this.checkedLabel.TabIndex = 29;
-            this.checkedLabel.Text = "Last checked: 4 hours ago";
+            this.checkedLabel.Text = "Last checked: 4 oras\r\n";
+            // 
+            // windowsLabel
+            // 
+            this.windowsLabel.AutoSize = true;
+            this.windowsLabel.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.windowsLabel.Location = new System.Drawing.Point(910, 129);
+            this.windowsLabel.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.windowsLabel.Name = "windowsLabel";
+            this.windowsLabel.Size = new System.Drawing.Size(146, 22);
+            this.windowsLabel.TabIndex = 27;
+            this.windowsLabel.Text = "Windows Update";
+            // 
+            // benefitLabel
+            // 
+            this.benefitLabel.AutoSize = true;
+            this.benefitLabel.Font = new System.Drawing.Font("Segoe UI Variable Text Semiligh", 7.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.benefitLabel.Location = new System.Drawing.Point(723, 159);
+            this.benefitLabel.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.benefitLabel.Name = "benefitLabel";
+            this.benefitLabel.Size = new System.Drawing.Size(128, 19);
+            this.benefitLabel.TabIndex = 25;
+            this.benefitLabel.Text = "Tignan ang benefits";
+            // 
+            // microsoftLabel
+            // 
+            this.microsoftLabel.AutoSize = true;
+            this.microsoftLabel.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.microsoftLabel.Location = new System.Drawing.Point(723, 129);
+            this.microsoftLabel.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.microsoftLabel.Name = "microsoftLabel";
+            this.microsoftLabel.Size = new System.Drawing.Size(122, 22);
+            this.microsoftLabel.TabIndex = 24;
+            this.microsoftLabel.Text = "Microsoft 365";
+            // 
+            // ownerLabel
+            // 
+            this.ownerLabel.AutoSize = true;
+            this.ownerLabel.Font = new System.Drawing.Font("Segoe UI Variable Text Semiligh", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ownerLabel.Location = new System.Drawing.Point(225, 152);
+            this.ownerLabel.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.ownerLabel.Name = "ownerLabel";
+            this.ownerLabel.Size = new System.Drawing.Size(128, 27);
+            this.ownerLabel.TabIndex = 23;
+            this.ownerLabel.Text = "deeznuts\'s PC";
+            // 
+            // windowsTextLabel
+            // 
+            this.windowsTextLabel.AutoSize = true;
+            this.windowsTextLabel.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.windowsTextLabel.Location = new System.Drawing.Point(225, 120);
+            this.windowsTextLabel.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.windowsTextLabel.Name = "windowsTextLabel";
+            this.windowsTextLabel.Size = new System.Drawing.Size(151, 32);
+            this.windowsTextLabel.TabIndex = 22;
+            this.windowsTextLabel.Text = "Windows 11 ";
+            // 
+            // systemLabel
+            // 
+            this.systemLabel.AutoSize = true;
+            this.systemLabel.Font = new System.Drawing.Font("Segoe UI Semibold", 19.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.systemLabel.Location = new System.Drawing.Point(16, 20);
+            this.systemLabel.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.systemLabel.Name = "systemLabel";
+            this.systemLabel.Size = new System.Drawing.Size(130, 46);
+            this.systemLabel.TabIndex = 20;
+            this.systemLabel.Text = "System";
             // 
             // windowsUpdateIcon
             // 
@@ -474,21 +571,12 @@
             this.windowsUpdateIcon.Enabled = false;
             this.windowsUpdateIcon.FlatAppearance.BorderSize = 0;
             this.windowsUpdateIcon.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.windowsUpdateIcon.Location = new System.Drawing.Point(1302, 209);
+            this.windowsUpdateIcon.Location = new System.Drawing.Point(868, 134);
+            this.windowsUpdateIcon.Margin = new System.Windows.Forms.Padding(2);
             this.windowsUpdateIcon.Name = "windowsUpdateIcon";
-            this.windowsUpdateIcon.Size = new System.Drawing.Size(57, 58);
+            this.windowsUpdateIcon.Size = new System.Drawing.Size(38, 37);
             this.windowsUpdateIcon.TabIndex = 28;
             this.windowsUpdateIcon.UseVisualStyleBackColor = true;
-            // 
-            // windowsLabel
-            // 
-            this.windowsLabel.AutoSize = true;
-            this.windowsLabel.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.windowsLabel.Location = new System.Drawing.Point(1365, 201);
-            this.windowsLabel.Name = "windowsLabel";
-            this.windowsLabel.Size = new System.Drawing.Size(232, 36);
-            this.windowsLabel.TabIndex = 27;
-            this.windowsLabel.Text = "Windows Update";
             // 
             // microsoftLogo
             // 
@@ -497,81 +585,34 @@
             this.microsoftLogo.Enabled = false;
             this.microsoftLogo.FlatAppearance.BorderSize = 0;
             this.microsoftLogo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.microsoftLogo.Location = new System.Drawing.Point(1012, 209);
+            this.microsoftLogo.Location = new System.Drawing.Point(675, 134);
+            this.microsoftLogo.Margin = new System.Windows.Forms.Padding(2);
             this.microsoftLogo.Name = "microsoftLogo";
-            this.microsoftLogo.Size = new System.Drawing.Size(57, 58);
+            this.microsoftLogo.Size = new System.Drawing.Size(38, 37);
             this.microsoftLogo.TabIndex = 26;
             this.microsoftLogo.UseVisualStyleBackColor = true;
-            // 
-            // benefitLabel
-            // 
-            this.benefitLabel.AutoSize = true;
-            this.benefitLabel.Font = new System.Drawing.Font("Segoe UI Variable Text Semiligh", 7.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.benefitLabel.Location = new System.Drawing.Point(1085, 248);
-            this.benefitLabel.Name = "benefitLabel";
-            this.benefitLabel.Size = new System.Drawing.Size(135, 28);
-            this.benefitLabel.TabIndex = 25;
-            this.benefitLabel.Text = "View benefits";
-            // 
-            // microsoftLabel
-            // 
-            this.microsoftLabel.AutoSize = true;
-            this.microsoftLabel.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.microsoftLabel.Location = new System.Drawing.Point(1084, 201);
-            this.microsoftLabel.Name = "microsoftLabel";
-            this.microsoftLabel.Size = new System.Drawing.Size(194, 36);
-            this.microsoftLabel.TabIndex = 24;
-            this.microsoftLabel.Text = "Microsoft 365";
-            // 
-            // ownerLabel
-            // 
-            this.ownerLabel.AutoSize = true;
-            this.ownerLabel.Font = new System.Drawing.Font("Segoe UI Variable Text Semiligh", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ownerLabel.Location = new System.Drawing.Point(338, 237);
-            this.ownerLabel.Name = "ownerLabel";
-            this.ownerLabel.Size = new System.Drawing.Size(210, 43);
-            this.ownerLabel.TabIndex = 23;
-            this.ownerLabel.Text = "deeznuts\'s PC";
-            // 
-            // windowsTextLabel
-            // 
-            this.windowsTextLabel.AutoSize = true;
-            this.windowsTextLabel.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.windowsTextLabel.Location = new System.Drawing.Point(337, 188);
-            this.windowsTextLabel.Name = "windowsTextLabel";
-            this.windowsTextLabel.Size = new System.Drawing.Size(232, 49);
-            this.windowsTextLabel.TabIndex = 22;
-            this.windowsTextLabel.Text = "Windows 11 ";
             // 
             // windowsIcon
             // 
             this.windowsIcon.BackgroundImage = global::CSELEC13_Finals.Properties.Resources.WindowsHomeIcon;
             this.windowsIcon.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.windowsIcon.Enabled = false;
-            this.windowsIcon.Location = new System.Drawing.Point(36, 177);
+            this.windowsIcon.Location = new System.Drawing.Point(24, 113);
+            this.windowsIcon.Margin = new System.Windows.Forms.Padding(2);
             this.windowsIcon.Name = "windowsIcon";
-            this.windowsIcon.Size = new System.Drawing.Size(253, 155);
+            this.windowsIcon.Size = new System.Drawing.Size(169, 99);
             this.windowsIcon.TabIndex = 21;
             this.windowsIcon.UseVisualStyleBackColor = true;
             // 
-            // systemLabel
-            // 
-            this.systemLabel.AutoSize = true;
-            this.systemLabel.Font = new System.Drawing.Font("Segoe UI Semibold", 19.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.systemLabel.Location = new System.Drawing.Point(24, 32);
-            this.systemLabel.Name = "systemLabel";
-            this.systemLabel.Size = new System.Drawing.Size(202, 71);
-            this.systemLabel.TabIndex = 20;
-            this.systemLabel.Text = "System";
-            // 
             // SysUC
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.SystemPanel);
             this.Location = new System.Drawing.Point(276, 8);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "SysUC";
-            this.Size = new System.Drawing.Size(1635, 1251);
+            this.Size = new System.Drawing.Size(1090, 742);
             this.SystemFlowLayoutPanel.ResumeLayout(false);
             this.SystemPanel.ResumeLayout(false);
             this.SystemPanel.PerformLayout();
