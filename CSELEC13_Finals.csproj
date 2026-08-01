@@ -55,6 +55,18 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UIControl\AccessibilityUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UIControl\AccessibilityUC.Designer.cs">
+      <DependentUpon>AccessibilityUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UIControl\AppsUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UIControl\AppsUC.Designer.cs">
+      <DependentUpon>AppsUC.cs</DependentUpon>
+    </Compile>
     <Compile Include="UIControl\BtUC.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -98,6 +110,12 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="UIControl\AccessibilityUC.resx">
+      <DependentUpon>AccessibilityUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIControl\AppsUC.resx">
+      <DependentUpon>AppsUC.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UIControl\BtUC.resx">
       <DependentUpon>BtUC.cs</DependentUpon>
     </EmbeddedResource>

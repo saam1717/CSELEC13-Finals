@@ -18,6 +18,8 @@ namespace CSELEC13_Finals
         UIControl.NetUC network = new UIControl.NetUC();
         UIControl.PersonaUC personalization = new UIControl.PersonaUC();
         UIControl.HomeUC home = new UIControl.HomeUC();
+        UIControl.AppsUC apps = new UIControl.AppsUC();
+        UIControl.AccessibilityUC accessibility = new UIControl.AccessibilityUC();
 
 
         public Form1()
@@ -47,7 +49,9 @@ namespace CSELEC13_Finals
 
         private void button1_Click(object sender, EventArgs e)
         {
-
+            mainPanel.Controls.Clear();
+            mainPanel.Controls.Add(apps);
+            apps.Dock = DockStyle.Fill;
         }
 
         private void CategoryPanel_Paint(object sender, PaintEventArgs e)
@@ -101,7 +105,9 @@ namespace CSELEC13_Finals
 
         private void button2_Click(object sender, EventArgs e)
         {
-
+            mainPanel.Controls.Clear();
+            mainPanel.Controls.Add(accessibility);
+            accessibility.Dock = DockStyle.Fill;
         }
 
         private void button4_Click(object sender, EventArgs e)
